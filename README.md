@@ -5,8 +5,9 @@ pass, opened on a phone at <https://demo.heartbank.net/>. The spec lives in the 
 memory files disagree, memory is canonical.
 
 - These are **drawings. They charge nobody**, and nothing here is live. heartbank.net itself is unchanged until the redesign is built.
-- **Every word on a board is the live site's own**, read from its source by `words.mjs` (never retyped). Khmer is the live site's draft,
-  marked as such in every Khmer board's footer until a native reader approves it.
+- **The words on the boards are the live site's own**, read from its source by `words.mjs` (never retyped); the few the redesign adds
+  (the estate footer's lines, taken from heartbank.org, and a handful of labels) are listed for review in the private spec. Khmer is the
+  live site's draft, marked as such in every Khmer board's footer until a native reader approves it.
 - Unlisted: hidden from search by named crawler in each page, and no `robots.txt`, so link previews work.
 - Public repo: it holds drawings only.
 

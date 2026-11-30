@@ -189,7 +189,7 @@ def nav(lang, current):
     out = []
     for key, label in items:
         cls = ' class="sub"' if key.startswith("g:") else ""
-        cur = ' aria-current="page"' if key == current else ""
+        cur = ' aria-current="page"' if key == current else (' aria-current="true"' if key == "publications" and (current or "").startswith("g:") else "")
         out.append('<a href="#"%s%s>%s</a>' % (cls, cur, esc(label)))
     return '<nav class="nav has-more" aria-label="%s">%s<span class="nav-more" aria-hidden="true">›</span></nav>' % ("Pages" if lang == "en" else "ទំព័រ", "".join(out))
 
@@ -270,8 +270,9 @@ def home(lang, forest=False):
     cards = "".join('<a class="door" href="#">%s<span class="eyebrow">%s</span><span class="title">%s</span><span class="lede">%s</span></a>' % (
         door_spot(k), esc(e), SM(esc(t)), SM(l)) for k, e, t, l in doors)
     if forest:
-        cards = ('<a class="door later" href="#">%s<span class="eyebrow">humankind.333.eco</span><span class="title">Forest of Humankind</span>'
-                 '<span class="lede owed">[ its one line, written when the forest is live ]</span></a>' % door_spot("forest")) + cards
+        # ⛔ no name and no host here: the forest is not public yet (MA A763, local until the founder's go); the board shows WHERE its card goes
+        cards = ('<a class="door later" href="#">%s<span class="lede owed">[ the forest\'s card: its name, address and one line, '
+                 'written when it is live ]</span></a>' % door_spot("forest")) + cards
     return one + "".join(shelves) + '<section class="doors">%s</section>' % cards
 
 def genre_page(lang, slug="positions", empty=False):
@@ -373,7 +374,7 @@ BOARDS = [
     ("HomeEnDesktop.html", "home", "2 · Home, English, desktop", DT, "en", "light", None, lambda: home("en")),
     ("HomeKmPhone.html", "home", "3 · Home, Khmer, phone", PH, "km", "light", None, lambda: home("km")),
     ("HomeEnDarkPhone.html", "home", "4 · Home, English, phone, dark", PH, "en", "dark", None, lambda: home("en")),
-    ("HomeForestPhone.html", "home", "5 · Home, once humankind.333.eco is live", PH, "en", "light", None, lambda: home("en", forest=True)),
+    ("HomeForestPhone.html", "home", "5 · Home, once the forest is live", PH, "en", "light", None, lambda: home("en", forest=True)),
     ("GenreEnPhone.html", "writing", "6 · Position Papers, English, phone", PH, "en", "light", "g:positions", lambda: genre_page("en")),
     ("GenreEnDesktop.html", "writing", "7 · Position Papers, English, desktop", DT, "en", "light", "g:positions", lambda: genre_page("en")),
     ("GenreKmPhone.html", "writing", "8 · Position Papers, Khmer, phone", PH, "km", "light", "g:positions", lambda: genre_page("km")),

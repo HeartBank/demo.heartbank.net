@@ -57,6 +57,9 @@ header { gap: 12px; }
 
 /* The page strip on a phone; the left panel at ≥ 1024 px (hb.css). The four genres live under Publications in the panel only. */
 .nav a.sub { display: none; }
+/* a genre or a paper is inside Publications: on a phone (where the genres are not in the strip) Publications carries the mark */
+.nav a[aria-current=true] { color: var(--ink); border-bottom-color: var(--accent); }
+@media (min-width: 1024px) { .app:has(>.nav)>.nav a[aria-current=true] { border-left-color: transparent; background: none; } }
 @media (min-width: 1024px) {
     .app:has(>.nav)>.nav a.sub { display: block; padding: 6px 12px 6px 26px; font-weight: 500; font-size: var(--fs-14); }
 }

@@ -61,7 +61,7 @@ small{display:block;margin-top:2rem;color:var(--dim)}
 <main>
 <div class="top"><button type="button" class="share" id="share" aria-label="Share this page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Share</button></div>
 <h1>heartbank.net redesign: drawings</h1>
-<p>The screens for the new heartbank.net: the front door, a list of papers, a paper, the roadmap and the footer, in English and Khmer, light and a dark pass. Every word is the live site&#8217;s own.</p>
+<p>The screens for the new heartbank.net: the front door, a list of papers, a paper, the roadmap and the footer, in English and Khmer, light and a dark pass. The words are the live site&#8217;s own, read from its source; the few the redesign adds are listed for review.</p>
 <a class="start" href="wall.html"><b>Start here</b><br>Every screen on one wall. Drag to pan, pinch to zoom, tap a screen to open it.</a>
 <ul>%s</ul>
 <small>These are drawings. They charge nobody, and nothing here is live. The Khmer is our own placeholder until a native reader approves it. The Earth drawings that lived here moved to <a href="https://demo.333.eco/earth/">demo.333.eco/earth/</a>; the native readers&#8217; review of the live site&#8217;s Khmer is at <a href="khmer/heartbank.net/">khmer/heartbank.net/</a>. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.</small>
