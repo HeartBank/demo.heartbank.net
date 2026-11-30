@@ -1,0 +1,22 @@
+{
+"HomeEnPhone.html": 4321,
+"HomeEnDesktop.html": 3456,
+"HomeKmPhone.html": 4477,
+"HomeEnDarkPhone.html": 4321,
+"HomeForestPhone.html": 4593,
+"GenreEnPhone.html": 17800,
+"GenreEnDesktop.html": 11266,
+"GenreKmPhone.html": 18802,
+"DocumentEnPhone.html": 2826,
+"DocumentEnDesktop.html": 7339,
+"DocumentKmPhone.html": 2832,
+"DocumentEnDarkPhone.html": 2826,
+"RoadmapEnPhone.html": 7419,
+"RoadmapEnDesktop.html": 5032,
+"RoadmapKmPhone.html": 7956,
+"StatePlannedPhone.html": 1418,
+"StateFailedPhone.html": 1105,
+"StateMissingPhone.html": 874,
+"StateEmptyPhone.html": 1041,
+"StatePlannedKmPhone.html": 1488
+}

@@ -1,0 +1,202 @@
+{
+ "pages": [
+  {
+   "id": "home",
+   "name": "Home"
+  },
+  {
+   "id": "writing",
+   "name": "Writing"
+  },
+  {
+   "id": "roadmap",
+   "name": "Roadmap"
+  },
+  {
+   "id": "states",
+   "name": "States"
+  }
+ ],
+ "artboards": [
+  {
+   "file": "HomeEnPhone.html",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 4321,
+   "title": "1 · Home, English, phone",
+   "page": "home"
+  },
+  {
+   "file": "HomeEnDesktop.html",
+   "x": 510,
+   "y": 0,
+   "w": 1280,
+   "h": 3456,
+   "title": "2 · Home, English, desktop",
+   "page": "home"
+  },
+  {
+   "file": "HomeKmPhone.html",
+   "x": 1910,
+   "y": 0,
+   "w": 390,
+   "h": 4477,
+   "title": "3 · Home, Khmer, phone",
+   "page": "home"
+  },
+  {
+   "file": "HomeEnDarkPhone.html",
+   "x": 2420,
+   "y": 0,
+   "w": 390,
+   "h": 4321,
+   "title": "4 · Home, English, phone, dark",
+   "page": "home"
+  },
+  {
+   "file": "HomeForestPhone.html",
+   "x": 2930,
+   "y": 0,
+   "w": 390,
+   "h": 4593,
+   "title": "5 · Home, once humankind.333.eco is live",
+   "page": "home"
+  },
+  {
+   "file": "GenreEnPhone.html",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 17800,
+   "title": "6 · Position Papers, English, phone",
+   "page": "writing"
+  },
+  {
+   "file": "GenreEnDesktop.html",
+   "x": 510,
+   "y": 0,
+   "w": 1280,
+   "h": 11266,
+   "title": "7 · Position Papers, English, desktop",
+   "page": "writing"
+  },
+  {
+   "file": "GenreKmPhone.html",
+   "x": 1910,
+   "y": 0,
+   "w": 390,
+   "h": 18802,
+   "title": "8 · Position Papers, Khmer, phone",
+   "page": "writing"
+  },
+  {
+   "file": "DocumentEnPhone.html",
+   "x": 2420,
+   "y": 0,
+   "w": 390,
+   "h": 2826,
+   "title": "9 · A document, English, phone (its opening)",
+   "page": "writing"
+  },
+  {
+   "file": "DocumentEnDesktop.html",
+   "x": 2930,
+   "y": 0,
+   "w": 1280,
+   "h": 7339,
+   "title": "10 · A document, English, desktop (whole)",
+   "page": "writing"
+  },
+  {
+   "file": "DocumentKmPhone.html",
+   "x": 4330,
+   "y": 0,
+   "w": 390,
+   "h": 2832,
+   "title": "11 · A document, Khmer, phone (its opening)",
+   "page": "writing"
+  },
+  {
+   "file": "DocumentEnDarkPhone.html",
+   "x": 4840,
+   "y": 0,
+   "w": 390,
+   "h": 2826,
+   "title": "12 · A document, English, phone, dark (its opening)",
+   "page": "writing"
+  },
+  {
+   "file": "RoadmapEnPhone.html",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 7419,
+   "title": "13 · Product Roadmap, English, phone",
+   "page": "roadmap"
+  },
+  {
+   "file": "RoadmapEnDesktop.html",
+   "x": 510,
+   "y": 0,
+   "w": 1280,
+   "h": 5032,
+   "title": "14 · Product Roadmap, English, desktop",
+   "page": "roadmap"
+  },
+  {
+   "file": "RoadmapKmPhone.html",
+   "x": 1910,
+   "y": 0,
+   "w": 390,
+   "h": 7956,
+   "title": "15 · Product Roadmap, Khmer, phone",
+   "page": "roadmap"
+  },
+  {
+   "file": "StatePlannedPhone.html",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 1418,
+   "title": "16 · A planned document (Annual Report 2026)",
+   "page": "states"
+  },
+  {
+   "file": "StateFailedPhone.html",
+   "x": 510,
+   "y": 0,
+   "w": 390,
+   "h": 1105,
+   "title": "17 · A document that could not load",
+   "page": "states"
+  },
+  {
+   "file": "StateMissingPhone.html",
+   "x": 1020,
+   "y": 0,
+   "w": 390,
+   "h": 874,
+   "title": "18 · No document at this address",
+   "page": "states"
+  },
+  {
+   "file": "StateEmptyPhone.html",
+   "x": 1530,
+   "y": 0,
+   "w": 390,
+   "h": 1041,
+   "title": "19 · A genre with no documents yet",
+   "page": "states"
+  },
+  {
+   "file": "StatePlannedKmPhone.html",
+   "x": 2040,
+   "y": 0,
+   "w": 390,
+   "h": 1488,
+   "title": "20 · A planned document, Khmer",
+   "page": "states"
+  }
+ ]
+}

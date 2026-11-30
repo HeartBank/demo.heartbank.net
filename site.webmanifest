@@ -1,0 +1,27 @@
+{
+  "name": "heartbank.net redesign: drawings",
+  "short_name": "demo.heartbank.net",
+  "description": "The new heartbank.net, drawn in English and Khmer, light and dark. These are drawings. They charge nobody.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fcfbfe",
+  "theme_color": "#0f52ba",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

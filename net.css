@@ -1,0 +1,186 @@
+/* heartbank.net — the redesign's own layer, drawn on top of the shared base (hb.css, a BYTE-IDENTICAL copy of
+   login.333.eco/public/hb.css; build-boards.py refuses to build when the copy differs from its source).
+   ⛔ No font size outside the estate scale (12 · 14 · 16 · 20 · 28 · 40): every size here is a --fs-* token.
+   SPEC.md (private repo HeartBank/heartbank.net) is the spec; memory is canonical for doctrine. */
+
+/* ── THE SURFACE'S OWN VALUES (one marked block, /build phase 2 §drawing) ─────────────────────────────────────────────
+   · --accent: heartbank.net is BLUE (the six-TLD rainbow: water for the Tree of Humanity). The light/dark PAIR is the one
+     brand.333.eco stages in data/tlds.json candidateValues.pairs.blue (7.15 : 1 on white · 4.52 : 1 on the dark worst case),
+     the same source heartbank.org's gold pair came from. hb.css's light accent is already this blue; its dark one is a mix.
+   · --warm / --warm-2: the front door's warmth (H3's reference: Airbnb's hospitality, F2), a warm paper under the hero and the
+     cards. A neutral, never a body color.
+   · --font-display / --font-read: Newsreader for titles (heartbank.org's display type) and for a document's text (the library's
+     room, F2: Stripe Press's quality — papers given space, quiet type). */
+:root {
+    --accent: #0f52ba; --accent-text: #0f52ba; --accent-ink: #fff;
+    --warm: #fbf6ee; --warm-2: #f3e9da; --warm-line: rgba(120, 84, 40, .16);
+    --font-display: "Newsreader", Georgia, serif; --font-read: "Newsreader", Georgia, serif;
+    --fs-title-km: var(--fs-20);
+}
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --accent: #4e8ef1; --accent-text: #4e8ef1; --accent-ink: #0a0a0f;
+        --warm: #17140f; --warm-2: #221d16; --warm-line: rgba(255, 220, 170, .12);
+    }
+}
+:root[data-theme="dark"] {
+    --accent: #4e8ef1; --accent-text: #4e8ef1; --accent-ink: #0a0a0f;
+    --warm: #17140f; --warm-2: #221d16; --warm-line: rgba(255, 220, 170, .12);
+}
+@media (min-width: 1024px) { :root { --fs-title-km: var(--fs-28); } }
+
+/* ── frame ─────────────────────────────────────────────────────────────────────────────────────────────────────────── */
+body { font-family: var(--font-text); }
+html[lang=km] body { font-family: var(--font-khmer), var(--font-text); }
+.app { padding-bottom: 0; }
+header { gap: 12px; }
+.wordmark { color: var(--ink); text-decoration: none; }
+
+/* The wordmark, heartbank.org's solved rule verbatim (Newsreader; the ® measured for its fallback glyph at 2x, /build Default 2). */
+.wordmark { font-family: var(--font-display); font-weight: 600; font-size: var(--fs-20); white-space: nowrap; letter-spacing: -.01em;
+    --emblem-cap: .66em; --emblem-size: calc(var(--emblem-cap) * 1.1); --emblem-box: calc(var(--emblem-size) / .7534); }
+.wordmark svg { display: inline-block; width: var(--emblem-box); height: var(--emblem-box); color: var(--accent); vertical-align: baseline;
+    margin-top: calc(var(--emblem-box) * -.09312); margin-bottom: calc(var(--emblem-box) * -.15333);
+    margin-left: calc(var(--emblem-box) * -.15343 + 1px); margin-right: calc(var(--emblem-box) * -.09312 - 1px); }
+.wordmark sup { font-size: .72em; font-weight: 500; vertical-align: -.27em; margin-left: .05em; line-height: 0;
+    /* heartbank.org's -.27em was measured WITH Tailwind's preflight under it (sup: position relative, top -.5em); this page has
+       no preflight, so the two lines below are part of the rule (measured 2026-11-29: without them the ® sat 7.2 px low, at the baseline) */
+    position: relative; top: -.5em; }
+.wordmark span { font-family: inherit; }
+.sm { font-size: .45em; font-weight: 500; vertical-align: .75em; margin-left: .05em; line-height: 0; }
+.nw { white-space: nowrap; }
+
+.share { display: inline-flex; align-items: center; gap: 7px; height: 34px; border: 1px solid var(--line-strong); border-radius: var(--r-pill);
+    padding: 0 13px; font: inherit; font-size: var(--fs-14); color: var(--ink); background: none; cursor: pointer; }
+.share svg { width: 16px; height: 16px; flex: none; }
+@media (max-width: 560px) { .share { height: 28px; padding: 0 8px; } .share .lbl { display: none; } }
+
+/* The page strip on a phone; the left panel at ≥ 1024 px (hb.css). The four genres live under Publications in the panel only. */
+.nav a.sub { display: none; }
+@media (min-width: 1024px) {
+    .app:has(>.nav)>.nav a.sub { display: block; padding: 6px 12px 6px 26px; font-weight: 500; font-size: var(--fs-14); }
+}
+
+/* ── shared type ───────────────────────────────────────────────────────────────────────────────────────────────────── */
+h1, h2, .title { font-family: var(--font-display); font-weight: 600; letter-spacing: -.015em; }
+h1:lang(km), h2:lang(km), .title:lang(km) { font-family: var(--font-khmer), var(--font-display); letter-spacing: 0; }
+/* English inside a Khmer page (a paper's title, abstract and text stay English): its own faces, never the Khmer stack */
+html[lang=km] [lang=en] { font-family: var(--font-text); line-height: 1.6; }
+html[lang=km] h1[lang=en], html[lang=km] .title[lang=en] { font-family: var(--font-display); letter-spacing: -.015em; line-height: 1.25; }
+html[lang=km] .prose[lang=en] { font-family: var(--font-read); }
+h1 { font-size: var(--fs-title); line-height: 1.15; margin: 18px 0 10px; }
+h1:lang(km) { font-size: var(--fs-title-km); line-height: 1.5; }
+.eyebrow { font-size: var(--fs-12); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-dim); margin: 0; }
+html[lang=km] .eyebrow { letter-spacing: 0; text-transform: none; font-size: var(--fs-14); font-weight: 500; }
+.meta { display: block; margin: 0; font-size: var(--fs-14); color: var(--ink-dim); }
+.feature p.abs { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: clip; }
+.back { display: inline-block; margin: 14px 0 0; padding: 4px 0; font-size: var(--fs-14); font-weight: 600; color: var(--accent-text); text-decoration: none; }
+.lede { font-size: var(--fs-16); }
+@media (min-width: 1024px) { .lede { font-size: var(--fs-20); } }
+a.link, .prose a, .colophon a, .who a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ── the front door (warmth) ────────────────────────────────────────────────────────────────────────────────────────── */
+.hero { text-align: left; padding: 0; margin: 6px 0 0; }
+.hero .scene { background: var(--warm); border: 1px solid var(--warm-line); border-radius: 22px; overflow: clip; }
+.hero .scene svg { display: block; width: 100%; height: auto; }
+.hero h1 { margin: 22px 0 0; max-width: 22ch; }
+html[lang=km] .hero h1 { max-width: none; }
+.shelf { margin: 40px 0 0; }
+.shelf-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+.shelf-head h2 { margin: 0; font-size: var(--fs-20); }
+.shelf-head h2 a { color: var(--ink); text-decoration: none; display: inline-block; padding: 4px 0; } /* a target of 28 px, never 20 (/beautify survey) */
+.shelf-head .more { font-size: var(--fs-14); font-weight: 600; color: var(--accent-text); text-decoration: none; white-space: nowrap; padding: 4px 0; }
+.shelf-note { margin: 8px 0 0; color: var(--ink-dim); font-size: var(--fs-14); }
+.feature { display: grid; gap: 16px; margin: 18px 0 0; padding: 20px; background: var(--warm); border: 1px solid var(--warm-line); border-radius: 18px; color: var(--ink); text-decoration: none; }
+.feature svg { width: 120px; height: auto; }
+.feature .title { font-size: var(--fs-28); line-height: 1.2; margin: 6px 0 8px; }
+.feature p.abs { margin: 0; color: var(--ink-dim); font-size: var(--fs-16); }
+@media (min-width: 720px) { .feature { grid-template-columns: 150px 1fr; align-items: start; } .feature svg { width: 150px; } }
+
+/* a list of documents: the library's room (the home's shelves and the genre index alike) */
+.docs { list-style: none; margin: 0; padding: 0; }
+.docs li { border-bottom: 1px solid var(--line); }
+.docs li:last-child { border-bottom: 0; }
+.docs a.doc { display: block; padding: 16px 0; color: var(--ink); text-decoration: none; }
+.docs .title { display: block; font-size: var(--fs-20); line-height: 1.3; margin: 4px 0 0; }
+.docs .abs { display: block; margin: 8px 0 0; color: var(--ink-dim); font-size: var(--fs-16); max-width: 62ch; }
+
+/* the doors: the institution's own pages, each card with its drawing (/build Default 5) */
+.doors { display: grid; gap: 14px; margin: 44px 0 0; }
+@media (min-width: 720px) { .doors { grid-template-columns: 1fr 1fr; } }
+.door { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 18px; color: var(--ink); text-decoration: none; }
+.door svg { display: block; width: 100%; height: auto; max-width: 180px; margin: 0 0 10px; }
+.door .title { display: block; font-size: var(--fs-20); line-height: 1.3; margin: 4px 0 6px; }
+.door .lede { display: block; margin: 0; color: var(--ink-dim); font-size: var(--fs-14); }
+.door.later { background: var(--warm); border-style: dashed; border-color: var(--warm-line); }
+
+/* ── a document: the reading room ──────────────────────────────────────────────────────────────────────────────────── */
+.doc-head { border-bottom: 1px solid var(--line); padding: 0 0 22px; margin: 0 0 26px; }
+.doc-head h1 { max-width: 24ch; }
+.doi { margin: 14px 0 0; font-family: var(--font-mono); font-size: var(--fs-12); color: var(--ink-dim); }
+.doi a { color: var(--ink-dim); }
+.callout { border: 1px solid var(--warm-line); background: var(--warm); border-radius: 14px; padding: 14px 16px; margin: 0 0 26px; font-size: var(--fs-14); color: var(--ink); }
+.callout h2 { font-family: var(--font-text); font-size: var(--fs-16); margin: 0 0 6px; letter-spacing: 0; }
+.callout p { margin: 0; }
+.prose { font-family: var(--font-read); font-size: var(--fs-20); line-height: 1.6; max-width: 34em; color: var(--ink); }
+.prose h1, .prose h2 { font-size: var(--fs-28); line-height: 1.25; margin: 1.6em 0 .5em; }
+.prose h3 { font-size: var(--fs-20); line-height: 1.3; margin: 1.4em 0 .4em; font-family: var(--font-display); }
+.prose p, .prose ul, .prose ol { margin: 0 0 1em; }
+.prose blockquote { margin: 1.2em 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--accent); color: var(--ink-dim); }
+.prose blockquote p { margin: 0; }
+.prose hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; overflow: visible; }
+.prose code { font-family: var(--font-mono); font-size: var(--fs-14); }
+.prose table { width: 100%; border-collapse: collapse; font-family: var(--font-text); font-size: var(--fs-14); line-height: 1.5; margin: 0 0 1.2em; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
+.prose th { font-weight: 600; }
+@media (max-width: 600px) { .prose { font-size: var(--fs-16); line-height: 1.65; } .prose h1, .prose h2 { font-size: var(--fs-20); } .prose h3 { font-size: var(--fs-16); } }
+.colophon { margin: 40px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); font-size: var(--fs-12); color: var(--ink-dim); line-height: 1.6; max-width: 62ch; }
+.colophon p { margin: 0 0 8px; }
+
+/* ── the roadmap ───────────────────────────────────────────────────────────────────────────────────────────────────── */
+.lede.it { font-style: italic; }
+html[lang=km] .lede.it { font-style: normal; }
+.statuses { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.statuses li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: baseline; font-size: var(--fs-14); color: var(--ink-dim); }
+html[lang=km] .statuses li { grid-template-columns: 8.5rem 1fr; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border-radius: var(--r-pill); padding: 2px 10px; font-size: var(--fs-12); font-weight: 600; white-space: nowrap; border: 1px solid; }
+.statuses .chip, .layer dd .chip { justify-self: start; }
+.chip i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.chip.sprouted { color: #1f6b43; border-color: rgba(31,107,67,.35); background: rgba(31,107,67,.08); }
+.chip.reaching { color: #0f52ba; border-color: rgba(15,82,186,.35); background: rgba(15,82,186,.07); }
+.chip.seeded { color: #7a5a12; border-color: rgba(122,90,18,.35); background: rgba(122,90,18,.08); }
+.chip.promised { color: #6b4aa0; border-color: rgba(107,74,160,.35); background: rgba(107,74,160,.08); }
+:root[data-theme="dark"] .chip.sprouted { color: #7fd1a3; } :root[data-theme="dark"] .chip.reaching { color: #8fb6f5; }
+:root[data-theme="dark"] .chip.seeded { color: #e3c27a; } :root[data-theme="dark"] .chip.promised { color: #c3a6ee; }
+.layers { display: grid; gap: 14px; margin: 26px 0 0; }
+.layer { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: grid; gap: 4px 16px; }
+@media (min-width: 720px) { .layer { grid-template-columns: 76px 1fr; } .layer > svg { grid-row: span 6; } }
+.layer > svg { width: 64px; height: 64px; }
+.layer h2 { font-size: var(--fs-20); margin: 2px 0 0; }
+.layer .maps { margin: 0; font-size: var(--fs-14); color: var(--ink-dim); }
+.layer .body { margin: 8px 0 4px; font-size: var(--fs-16); }
+.layer dl { margin: 4px 0 0; display: grid; gap: 10px; }
+.layer dl div { display: grid; grid-template-columns: 4.5rem 1fr; gap: 10px; font-size: var(--fs-14); border-top: 1px solid var(--line); padding-top: 10px; }
+.layer dt { font-weight: 600; color: var(--ink); }
+.layer dd { margin: 0; color: var(--ink-dim); }
+.layer dd .chip { margin: 0 0 6px; }
+.faces { list-style: none; margin: 10px 0 0; padding: 0; }
+.faces li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: var(--fs-16); }
+.faces li a { font-weight: 600; color: var(--accent-text); text-decoration: none; display: inline-block; padding: 2px 0; }
+.faces li span { color: var(--ink-dim); display: block; font-size: var(--fs-14); }
+
+/* ── the footer (/build Defaults 2, 6, 9) ──────────────────────────────────────────────────────────────────────────── */
+footer.site { margin: 56px 0 0; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--ink-dim); font-size: var(--fs-14); text-align: left; }
+.slogan { font-family: var(--font-display); font-size: var(--fs-20); color: var(--ink); margin: 0 0 18px; font-weight: 600; }
+html[lang=km] .slogan { font-family: var(--font-khmer), var(--font-display); }
+.slogan .wordmark { font-size: inherit; }
+.disc { margin: 0 0 12px; font-size: var(--fs-12); line-height: 1.6; }
+.foot-note { margin: 0 0 6px; font-size: var(--fs-12); }
+.foot-row { display: flex; flex-direction: row; justify-content: space-between; align-items: center; text-align: left; gap: 12px 16px; flex-wrap: wrap; margin: 18px 0 0; font-size: var(--fs-14); }
+.foot-row p { margin: 0; }
+.who { font-size: var(--fs-14); color: var(--ink); }
+footer.site .seg { font-size: var(--fs-12); }
+
+/* drawing-only furniture: nothing below ships in the site */
+.board-note { display: block; text-align: center; margin: 0 0 18px; font: 500 var(--fs-12)/1 var(--font-mono); color: var(--ink-dim); }
+.owed { border: 1px dashed var(--line-strong); border-radius: 10px; padding: 8px 10px; font: var(--fs-12)/1.5 var(--font-mono); color: var(--ink-dim); }

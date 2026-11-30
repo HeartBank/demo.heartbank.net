@@ -1,2 +1,160 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=https://demo.333.eco/earth/wall.html"><link rel="canonical" href="https://demo.333.eco/earth/wall.html"><title>Moved</title></head><body><p><a href="https://demo.333.eco/earth/wall.html">These drawings moved to https://demo.333.eco/earth/wall.html</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="bingbot" content="noindex,nofollow">
+<meta name="slurp" content="noindex,nofollow">
+<meta name="yandex" content="noindex,nofollow">
+<title>heartbank.net redesign — the wall</title>
+<meta name="theme-color" content="#15803d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root{
+    --bg:#fcfbfe; --surface:#f4f1fb; --surface-2:#ebe7f5;
+    --line:rgba(20,16,30,0.12); --line-strong:rgba(20,16,30,0.28);
+    --ink:#16141c; --ink-dim:#5b5766; --ink-faint:#6e6a79;
+    --accent:#15803d; --accent-soft:#106430; --accent-ink:#fff;
+    --accent-wash:rgba(16,100,48,.10); --accent-edge:rgba(16,100,48,.25);
+    --font-display:"Newsreader",Georgia,serif;
+    --font-text:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
+    --font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --bg:#0a0a0f; --surface:#17171d; --surface-2:#1f1f27;
+    --line:rgba(255,255,255,0.08); --line-strong:rgba(255,255,255,0.18);
+    --ink:#f5f5f7; --ink-dim:#9b9ba5; --ink-faint:#888893;
+    --accent:#3fa564; --accent-soft:#96c6a8; --accent-ink:#08130c;
+    --accent-wash:rgba(63,165,100,.14); --accent-edge:rgba(63,165,100,.32);
+  }}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html,body{margin:0;height:100%;overflow:hidden;background:var(--surface-2);
+       color:var(--ink);font-family:var(--font-text)}
+  header{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;gap:14px;
+       flex-wrap:wrap;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+  .home{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:inherit;text-decoration:none}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap}
+  .tab{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;
+       border:1px solid var(--line-strong);background:transparent;color:var(--ink-dim);
+       border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+  .tab[aria-pressed="true"]{background:var(--accent-wash);border-color:var(--accent-edge);color:var(--accent-soft)}
+  .tab .n{opacity:.55;margin-left:3px}
+  .zoom{margin-left:auto;display:flex;gap:6px;align-items:center}
+  .zoom button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line-strong);
+       background:transparent;color:var(--ink);font-size:1rem;cursor:pointer}
+  .zoom .fit{width:auto;padding:0 13px;font-family:var(--font-mono);font-size:.72rem}
+  #stage{position:fixed;inset:0;top:0;overflow:hidden;cursor:grab;touch-action:none}
+  #stage.drag{cursor:grabbing}
+  #world{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+  /* NO overflow:hidden here — it clips the caption, which sits above the frame.
+     The iframe does its own corner clipping instead. */
+  .frame{position:absolute;display:block;text-decoration:none;color:inherit;
+       background:var(--bg);border:1px solid var(--line);border-radius:10px;
+       box-shadow:0 8px 28px rgba(20,16,30,.10)}
+  /* A caption wraps to its own frame's width and grows UPWARD from the frame's top,
+     so a long title can never run across the next screen's caption. */
+  .frame .cap{position:absolute;left:0;right:0;bottom:100%;margin-bottom:8px;font-family:var(--font-mono);font-size:12px;
+       letter-spacing:.03em;color:var(--ink-dim);
+       line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+  .frame iframe{border:0;display:block;pointer-events:none;background:var(--bg);border-radius:9px}
+  .note{position:absolute;background:#fdf3c7;color:#3b3320;border-radius:8px;padding:12px 14px;
+       font-size:13px;line-height:1.5;box-shadow:0 6px 18px rgba(20,16,30,.14);white-space:pre-wrap}
+  .hint{position:fixed;left:14px;bottom:12px;z-index:5;font-family:var(--font-mono);font-size:.66rem;
+       letter-spacing:.04em;text-transform:uppercase;color:var(--ink-faint);
+       background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+</style>
+<script src="./analytics.js?v=6b21c26b"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="./">&#8592; heartbank.net redesign</a>
+  <div class="tabs"><button class="tab" data-page="home">Home <span class="n">5</span></button><button class="tab" data-page="writing">Writing <span class="n">7</span></button><button class="tab" data-page="roadmap">Roadmap <span class="n">3</span></button><button class="tab" data-page="states">States <span class="n">5</span></button></div>
+  <div class="zoom">
+    <button class="fit" id="fit">Fit</button>
+    <button id="out" aria-label="Zoom out">&#8722;</button>
+    <button id="in" aria-label="Zoom in">+</button>
+  </div>
+</header>
+<div id="stage"><div id="world"><div class="page" data-page="home" hidden><a class="frame" href="HomeEnPhone.html?v=50ebdbf4" target="_blank" style="left:0px;top:0px;width:390px;height:4321px"><span class="cap">1 · Home, English, phone</span><iframe data-src="HomeEnPhone.html?v=50ebdbf4" width="390" height="4321" loading="lazy" title="1 · Home, English, phone" scrolling="no"></iframe></a><a class="frame" href="HomeEnDesktop.html?v=ee36eb28" target="_blank" style="left:510px;top:0px;width:1280px;height:3456px"><span class="cap">2 · Home, English, desktop</span><iframe data-src="HomeEnDesktop.html?v=ee36eb28" width="1280" height="3456" loading="lazy" title="2 · Home, English, desktop" scrolling="no"></iframe></a><a class="frame" href="HomeKmPhone.html?v=abefabd9" target="_blank" style="left:1910px;top:0px;width:390px;height:4477px"><span class="cap">3 · Home, Khmer, phone</span><iframe data-src="HomeKmPhone.html?v=abefabd9" width="390" height="4477" loading="lazy" title="3 · Home, Khmer, phone" scrolling="no"></iframe></a><a class="frame" href="HomeEnDarkPhone.html?v=68d7062a" target="_blank" style="left:2420px;top:0px;width:390px;height:4321px"><span class="cap">4 · Home, English, phone, dark</span><iframe data-src="HomeEnDarkPhone.html?v=68d7062a" width="390" height="4321" loading="lazy" title="4 · Home, English, phone, dark" scrolling="no"></iframe></a><a class="frame" href="HomeForestPhone.html?v=be9752c0" target="_blank" style="left:2930px;top:0px;width:390px;height:4593px"><span class="cap">5 · Home, once humankind.333.eco is live</span><iframe data-src="HomeForestPhone.html?v=be9752c0" width="390" height="4593" loading="lazy" title="5 · Home, once humankind.333.eco is live" scrolling="no"></iframe></a></div><div class="page" data-page="writing" hidden><a class="frame" href="GenreEnPhone.html?v=23c99d2c" target="_blank" style="left:0px;top:0px;width:390px;height:17800px"><span class="cap">6 · Position Papers, English, phone</span><iframe data-src="GenreEnPhone.html?v=23c99d2c" width="390" height="17800" loading="lazy" title="6 · Position Papers, English, phone" scrolling="no"></iframe></a><a class="frame" href="GenreEnDesktop.html?v=136e23b2" target="_blank" style="left:510px;top:0px;width:1280px;height:11266px"><span class="cap">7 · Position Papers, English, desktop</span><iframe data-src="GenreEnDesktop.html?v=136e23b2" width="1280" height="11266" loading="lazy" title="7 · Position Papers, English, desktop" scrolling="no"></iframe></a><a class="frame" href="GenreKmPhone.html?v=ba312af5" target="_blank" style="left:1910px;top:0px;width:390px;height:18802px"><span class="cap">8 · Position Papers, Khmer, phone</span><iframe data-src="GenreKmPhone.html?v=ba312af5" width="390" height="18802" loading="lazy" title="8 · Position Papers, Khmer, phone" scrolling="no"></iframe></a><a class="frame" href="DocumentEnPhone.html?v=2d058c13" target="_blank" style="left:2420px;top:0px;width:390px;height:2826px"><span class="cap">9 · A document, English, phone (its opening)</span><iframe data-src="DocumentEnPhone.html?v=2d058c13" width="390" height="2826" loading="lazy" title="9 · A document, English, phone (its opening)" scrolling="no"></iframe></a><a class="frame" href="DocumentEnDesktop.html?v=dcd54103" target="_blank" style="left:2930px;top:0px;width:1280px;height:7339px"><span class="cap">10 · A document, English, desktop (whole)</span><iframe data-src="DocumentEnDesktop.html?v=dcd54103" width="1280" height="7339" loading="lazy" title="10 · A document, English, desktop (whole)" scrolling="no"></iframe></a><a class="frame" href="DocumentKmPhone.html?v=243d0339" target="_blank" style="left:4330px;top:0px;width:390px;height:2832px"><span class="cap">11 · A document, Khmer, phone (its opening)</span><iframe data-src="DocumentKmPhone.html?v=243d0339" width="390" height="2832" loading="lazy" title="11 · A document, Khmer, phone (its opening)" scrolling="no"></iframe></a><a class="frame" href="DocumentEnDarkPhone.html?v=2e8b4db1" target="_blank" style="left:4840px;top:0px;width:390px;height:2826px"><span class="cap">12 · A document, English, phone, dark (its opening)</span><iframe data-src="DocumentEnDarkPhone.html?v=2e8b4db1" width="390" height="2826" loading="lazy" title="12 · A document, English, phone, dark (its opening)" scrolling="no"></iframe></a></div><div class="page" data-page="roadmap" hidden><a class="frame" href="RoadmapEnPhone.html?v=417ba795" target="_blank" style="left:0px;top:0px;width:390px;height:7419px"><span class="cap">13 · Product Roadmap, English, phone</span><iframe data-src="RoadmapEnPhone.html?v=417ba795" width="390" height="7419" loading="lazy" title="13 · Product Roadmap, English, phone" scrolling="no"></iframe></a><a class="frame" href="RoadmapEnDesktop.html?v=dda91ab6" target="_blank" style="left:510px;top:0px;width:1280px;height:5032px"><span class="cap">14 · Product Roadmap, English, desktop</span><iframe data-src="RoadmapEnDesktop.html?v=dda91ab6" width="1280" height="5032" loading="lazy" title="14 · Product Roadmap, English, desktop" scrolling="no"></iframe></a><a class="frame" href="RoadmapKmPhone.html?v=31f88d02" target="_blank" style="left:1910px;top:0px;width:390px;height:7956px"><span class="cap">15 · Product Roadmap, Khmer, phone</span><iframe data-src="RoadmapKmPhone.html?v=31f88d02" width="390" height="7956" loading="lazy" title="15 · Product Roadmap, Khmer, phone" scrolling="no"></iframe></a></div><div class="page" data-page="states" hidden><a class="frame" href="StatePlannedPhone.html?v=63d82576" target="_blank" style="left:0px;top:0px;width:390px;height:1418px"><span class="cap">16 · A planned document (Annual Report 2026)</span><iframe data-src="StatePlannedPhone.html?v=63d82576" width="390" height="1418" loading="lazy" title="16 · A planned document (Annual Report 2026)" scrolling="no"></iframe></a><a class="frame" href="StateFailedPhone.html?v=3c4ccd3e" target="_blank" style="left:510px;top:0px;width:390px;height:1105px"><span class="cap">17 · A document that could not load</span><iframe data-src="StateFailedPhone.html?v=3c4ccd3e" width="390" height="1105" loading="lazy" title="17 · A document that could not load" scrolling="no"></iframe></a><a class="frame" href="StateMissingPhone.html?v=a6da780e" target="_blank" style="left:1020px;top:0px;width:390px;height:874px"><span class="cap">18 · No document at this address</span><iframe data-src="StateMissingPhone.html?v=a6da780e" width="390" height="874" loading="lazy" title="18 · No document at this address" scrolling="no"></iframe></a><a class="frame" href="StateEmptyPhone.html?v=c06a82a6" target="_blank" style="left:1530px;top:0px;width:390px;height:1041px"><span class="cap">19 · A genre with no documents yet</span><iframe data-src="StateEmptyPhone.html?v=c06a82a6" width="390" height="1041" loading="lazy" title="19 · A genre with no documents yet" scrolling="no"></iframe></a><a class="frame" href="StatePlannedKmPhone.html?v=287df023" target="_blank" style="left:2040px;top:0px;width:390px;height:1488px"><span class="cap">20 · A planned document, Khmer</span><iframe data-src="StatePlannedKmPhone.html?v=287df023" width="390" height="1488" loading="lazy" title="20 · A planned document, Khmer" scrolling="no"></iframe></a></div></div></div>
+<p class="hint">Drag to pan &#183; scroll or pinch to zoom &#183; tap a screen to open it</p>
+<script>
+(function(){
+  var stage=document.getElementById('stage'), world=document.getElementById('world');
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var s=1, tx=0, ty=0, active=null;
+  function apply(){ world.style.transform='translate('+tx+'px,'+ty+'px) scale('+s+')'; }
+  function head(){ return document.querySelector('header').offsetHeight; }
+  function boxOf(page){
+    var els=[].slice.call(page.children), b={x1:1e9,y1:1e9,x2:-1e9,y2:-1e9};
+    els.forEach(function(el){
+      var x=parseFloat(el.style.left)||0, y=parseFloat(el.style.top)||0;
+      var w=parseFloat(el.style.width)||240, h=parseFloat(el.style.height)||el.offsetHeight||120;
+      b.x1=Math.min(b.x1,x); var cap=el.querySelector('.cap'); b.y1=Math.min(b.y1,y-(cap?cap.offsetHeight+10:30)); b.x2=Math.max(b.x2,x+w); b.y2=Math.max(b.y2,y+h);
+    });
+    return b;
+  }
+  function fit(){
+    if(!active) return;
+    var b=boxOf(active), pad=48, top=head();
+    var vw=window.innerWidth-pad*2, vh=window.innerHeight-top-pad*2;
+    s=Math.min(vw/Math.max(1,b.x2-b.x1), vh/Math.max(1,b.y2-b.y1), 1);
+    tx=pad-b.x1*s + Math.max(0,(vw-(b.x2-b.x1)*s))/2;
+    ty=top+pad-b.y1*s;
+    apply();
+  }
+  function show(id){
+    [].slice.call(document.querySelectorAll('.page')).forEach(function(p){
+      var on=p.getAttribute('data-page')===id; p.hidden=!on; if(on) active=p;
+    });
+    tabs.forEach(function(t){ t.setAttribute('aria-pressed', String(t.getAttribute('data-page')===id)); });
+    // load this page's frames once it is shown
+    [].slice.call(active.querySelectorAll('iframe[data-src]')).forEach(function(f){
+      f.src=f.getAttribute('data-src'); f.removeAttribute('data-src');
+    });
+    fit();
+  }
+  tabs.forEach(function(t){ t.addEventListener('click', function(){ show(t.getAttribute('data-page')); }); });
+  document.getElementById('fit').addEventListener('click', fit);
+  function zoomAt(f, cx, cy){
+    var ns=Math.min(3, Math.max(0.06, s*f));
+    tx=cx-(cx-tx)*(ns/s); ty=cy-(cy-ty)*(ns/s); s=ns; apply();
+  }
+  document.getElementById('in').addEventListener('click', function(){ zoomAt(1.25, innerWidth/2, innerHeight/2); });
+  document.getElementById('out').addEventListener('click', function(){ zoomAt(0.8, innerWidth/2, innerHeight/2); });
+  stage.addEventListener('wheel', function(e){
+    e.preventDefault();
+    if(e.ctrlKey||e.metaKey) zoomAt(Math.pow(0.995,e.deltaY), e.clientX, e.clientY);
+    else { tx-=e.deltaX; ty-=e.deltaY; apply(); }
+  }, {passive:false});
+  var pts={}, last=null, moved=false;
+  stage.addEventListener('pointerdown', function(e){
+    pts[e.pointerId]={x:e.clientX,y:e.clientY}; moved=false;
+    stage.setPointerCapture(e.pointerId); stage.classList.add('drag');
+  });
+  stage.addEventListener('pointermove', function(e){
+    if(!pts[e.pointerId]) return;
+    var ids=Object.keys(pts);
+    var prev=pts[e.pointerId]; pts[e.pointerId]={x:e.clientX,y:e.clientY};
+    if(ids.length===1){
+      tx+=e.clientX-prev.x; ty+=e.clientY-prev.y;
+      if(Math.abs(e.clientX-prev.x)+Math.abs(e.clientY-prev.y)>2) moved=true;
+      apply();
+    } else if(ids.length===2){
+      var a=pts[ids[0]], b=pts[ids[1]];
+      var dist=Math.hypot(a.x-b.x,a.y-b.y);
+      if(last) zoomAt(dist/last, (a.x+b.x)/2, (a.y+b.y)/2);
+      last=dist; moved=true;
+    }
+  });
+  function up(e){ delete pts[e.pointerId]; if(!Object.keys(pts).length){ last=null; stage.classList.remove('drag'); } }
+  stage.addEventListener('pointerup', up); stage.addEventListener('pointercancel', up);
+  // a pan must not count as a tap on a frame
+  stage.addEventListener('click', function(e){ if(moved){ e.preventDefault(); e.stopPropagation(); } }, true);
+  window.addEventListener('resize', fit);
+  show(tabs[0].getAttribute('data-page'));
+})();
+</script>
+</body>
+</html>
