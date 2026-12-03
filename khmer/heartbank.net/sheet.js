@@ -1,5 +1,5 @@
 // The Khmer review page (/khmer-review). Reads this site's words (sheet.json), the tool's own words (words.json) and what the
-// native readers have entered (translate.333.eco); with a reviewer's private link (#k=…) a press is saved as a new row.
+// native readers have entered (task.333.eco); with a reviewer's private link (#k=…) a press is saved as a new row.
 // ⛔ Every stored text is rendered as TEXT (textContent), never HTML. ⛔ The link's token stays in the fragment and in memory.
 // ⭐ Unsent text (a correction or a question typed but not saved) is kept in this device's localStorage until it is saved or
 //   canceled, so a dropped page loses nothing; it never holds the token.

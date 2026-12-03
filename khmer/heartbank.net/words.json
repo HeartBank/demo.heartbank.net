@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "The review tool's OWN words (the page, its instructions, the home page at translate.333.eco). Our Khmer is a draft until a native reader approves it in the tool's own sheet (demo.333.eco/khmer/translate.333.eco/); `review.mjs self-apply` writes the approved Khmer here and marks it reviewed. ⛔ Never mark an entry reviewed by hand.",
+ "note": "The review tool's OWN words (the page, its instructions, the home page at task.333.eco). Our Khmer is a draft until a native reader approves it in the tool's own sheet (demo.333.eco/khmer/translate.333.eco/); `review.mjs self-apply` writes the approved Khmer here and marks it reviewed. ⛔ Never mark an entry reviewed by hand.",
  "groups": [
   {
    "name": "Review page · buttons and labels",
@@ -268,8 +268,8 @@
      "status": "draft"
     },
     "kept": {
-     "en": "Entries are kept at translate.333.eco, without names on this page. A site changes only when its makers bring the approved Khmer in.",
-     "km": "ការបញ្ចូលត្រូវបានរក្សាទុកនៅ translate.333.eco ដោយគ្មានឈ្មោះនៅលើទំព័រនេះ។ គេហទំព័រផ្លាស់ប្តូរ លុះត្រាតែអ្នកបង្កើតវានាំយកភាសាខ្មែរដែលបានអនុម័តចូល។",
+     "en": "Entries are kept at task.333.eco, without names on this page. A site changes only when its makers bring the approved Khmer in.",
+     "km": "ការបញ្ចូលត្រូវបានរក្សាទុកនៅ task.333.eco ដោយគ្មានឈ្មោះនៅលើទំព័រនេះ។ គេហទំព័រផ្លាស់ប្តូរ លុះត្រាតែអ្នកបង្កើតវានាំយកភាសាខ្មែរដែលបានអនុម័តចូល។",
      "status": "draft"
     },
     "ownDraft": {
@@ -291,7 +291,7 @@
    "name_km": "ទំព័រពិនិត្យ · ការណែនាំ និងបាតទំព័រ"
   },
   {
-   "name": "Home page · translate.333.eco",
+   "name": "Home page · task.333.eco",
    "entries": {
     "homeLede": {
      "en": "The sites whose Khmer you can review. Each opens with your own link.",
@@ -364,7 +364,7 @@
      "status": "draft"
     }
    },
-   "name_km": "ទំព័រដើម · translate.333.eco"
+   "name_km": "ទំព័រដើម · task.333.eco"
   },
   {
    "name": "Task pages · typing and choosing (private tasks)",
@@ -519,6 +519,31 @@
      "km": "ជម្រើសរបស់អ្នក",
      "status": "draft"
     },
+    "judgeLede": {
+     "en": "Each item shows a question and a passage found for it. Read the passage and choose whether it answers the question. Judge only the words shown here.",
+     "km": "ធាតុនីមួយៗ បង្ហាញសំណួរមួយ និងអត្ថបទមួយដែលបានរកឃើញសម្រាប់វា។ សូមអានអត្ថបទ ហើយជ្រើសថា តើវាឆ្លើយសំណួរនេះឬទេ។ សូមវិនិច្ឆ័យតែពាក្យដែលបង្ហាញនៅទីនេះប៉ុណ្ណោះ។",
+     "status": "draft"
+    },
+    "judgedDone": {
+     "en": "{a} of {b} judged",
+     "km": "បានវិនិច្ឆ័យ {a} ក្នុងចំណោម {b}",
+     "status": "draft"
+    },
+    "theQuestion": {
+     "en": "The question",
+     "km": "សំណួរ",
+     "status": "draft"
+    },
+    "answersIt": {
+     "en": "Answers it",
+     "km": "ឆ្លើយសំណួរនេះ",
+     "status": "draft"
+    },
+    "notAnswer": {
+     "en": "Doesn't answer it",
+     "km": "មិនឆ្លើយសំណួរនេះទេ",
+     "status": "draft"
+    },
     "choicesDone": {
      "en": "{a} of {b} pages chosen",
      "km": "បានជ្រើសរើស {a} ក្នុងចំណោម {b} ទំព័រ",
@@ -642,6 +667,171 @@
     "machineReading": {
      "en": "a machine reading from an early experiment, not typed",
      "km": "ការអានដោយម៉ាស៊ីន ពីការសាកល្បងដំបូង មិនមែនជាការវាយទេ",
+     "status": "draft"
+    },
+    "upDone": {
+     "en": "{a} of {b} sent",
+     "km": "បានផ្ញើ {a} នៃ {b}",
+     "status": "draft"
+    },
+    "upAllSent": {
+     "en": "All sent. Thank you.",
+     "km": "បានផ្ញើទាំងអស់ហើយ។ សូមអរគុណ។",
+     "status": "draft"
+    },
+    "upTakePhoto": {
+     "en": "Take a photo",
+     "km": "ថតរូប",
+     "status": "draft"
+    },
+    "upChoose": {
+     "en": "Choose a picture",
+     "km": "ជ្រើសរើសរូបភាព",
+     "status": "draft"
+    },
+    "upSend": {
+     "en": "Send",
+     "km": "ផ្ញើ",
+     "status": "draft"
+    },
+    "upSending": {
+     "en": "Sending…",
+     "km": "កំពុងផ្ញើ…",
+     "status": "draft"
+    },
+    "upSent": {
+     "en": "Sent {when} · {size}",
+     "km": "បានផ្ញើ {when} · {size}",
+     "status": "draft"
+    },
+    "upChosen": {
+     "en": "Chosen: {size}",
+     "km": "បានជ្រើសរើស៖ {size}",
+     "status": "draft"
+    },
+    "upLatest": {
+     "en": "If you send another picture for this item, the last one you send is the one used.",
+     "km": "ប្រសិនបើអ្នកផ្ញើរូបភាពមួយទៀតសម្រាប់ធាតុនេះ រូបភាពចុងក្រោយដែលអ្នកផ្ញើ គឺជារូបភាពដែលត្រូវប្រើ។",
+     "status": "draft"
+    },
+    "upNotPicture": {
+     "en": "That file is not a picture. Please choose a photo or a screenshot.",
+     "km": "ឯកសារនោះមិនមែនជារូបភាពទេ។ សូមជ្រើសរើសរូបថត ឬរូបថតអេក្រង់។",
+     "status": "draft"
+    },
+    "upTooBig": {
+     "en": "That picture is too large to send (over 25 MB).",
+     "km": "រូបភាពនោះធំពេកមិនអាចផ្ញើបានទេ (លើសពី ២៥ MB)។",
+     "status": "draft"
+    },
+    "upFile": {
+     "en": "Download: {name}",
+     "km": "ទាញយក៖ {name}",
+     "status": "draft"
+    },
+    "upFull": {
+     "en": "The store is full for now. Thon will make room; please try again later.",
+     "km": "កន្លែងផ្ទុកពេញហើយសម្រាប់ពេលនេះ។ ថូងនឹងធ្វើឱ្យមានកន្លែង សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។",
+     "status": "draft"
+    },
+    "listenLede": {
+     "en": "Listen to the voice made from your own recordings. For each line, choose whether it sounds like you. Only you and Thon can hear these.",
+     "km": "សូមស្តាប់សំឡេងដែលបង្កើតពីការថតរបស់អ្នកផ្ទាល់។ សម្រាប់ប្រយោគនីមួយៗ សូមជ្រើសថា តើវាស្តាប់ទៅដូចអ្នកឬទេ។ មានតែអ្នក និងថូងប៉ុណ្ណោះ ដែលអាចស្តាប់សំឡេងទាំងនេះបាន។",
+     "status": "draft"
+    },
+    "listenDone": {
+     "en": "{a} of {b} heard",
+     "km": "បានស្តាប់ {a} ក្នុងចំណោម {b}",
+     "status": "draft"
+    },
+    "listenAllDone": {
+     "en": "Every line is heard. Thank you!",
+     "km": "បានស្តាប់ប្រយោគទាំងអស់ហើយ។ សូមអរគុណ!",
+     "status": "draft"
+    },
+    "soundsLikeMe": {
+     "en": "Sounds like me",
+     "km": "ស្តាប់ទៅដូចខ្ញុំ",
+     "status": "draft"
+    },
+    "notLikeMe": {
+     "en": "Doesn't sound like me",
+     "km": "ស្តាប់ទៅមិនដូចខ្ញុំទេ",
+     "status": "draft"
+    },
+    "listenWrong": {
+     "en": "Say what sounds wrong",
+     "km": "ប្រាប់ថាអ្វីស្តាប់ទៅខុស",
+     "status": "draft"
+    },
+    "listenWrongLabel": {
+     "en": "What sounds wrong?",
+     "km": "តើអ្វីស្តាប់ទៅខុស?",
+     "status": "draft"
+    },
+    "listenApproveQ": {
+     "en": "Use this voice for your own videos?",
+     "km": "ប្រើសំឡេងនេះសម្រាប់វីដេអូរបស់អ្នកផ្ទាល់ឬទេ?",
+     "status": "draft"
+    },
+    "listenApproveYes": {
+     "en": "Yes, use this voice",
+     "km": "ប្រើសំឡេងនេះ",
+     "status": "draft"
+    },
+    "listenApproveNo": {
+     "en": "Not yet",
+     "km": "មិនទាន់ទេ",
+     "status": "draft"
+    },
+    "listenApproveNote": {
+     "en": "Your answer is about how the voice sounds. It never widens what you agreed to, and you can still stop at any time.",
+     "km": "ចម្លើយរបស់អ្នក គឺអំពីរបៀបដែលសំឡេងនេះស្តាប់ទៅ។ វាមិនពង្រីកអ្វីដែលអ្នកបានយល់ព្រមនោះទេ ហើយអ្នកនៅតែអាចឈប់បានពេលណាក៏បាន។",
+     "status": "draft"
+    },
+    "listenNoClip": {
+     "en": "This line has no sound yet.",
+     "km": "ប្រយោគនេះមិនទាន់មានសំឡេងនៅឡើយទេ។",
+     "status": "draft"
+    },
+    "langEn": {
+     "en": "English",
+     "km": "ភាសាអង់គ្លេស",
+     "status": "draft"
+    },
+    "langKm": {
+     "en": "Khmer",
+     "km": "ភាសាខ្មែរ",
+     "status": "draft"
+    },
+    "langEs": {
+     "en": "Spanish",
+     "km": "ភាសាអេស្ប៉ាញ",
+     "status": "draft"
+    },
+    "langZh": {
+     "en": "Chinese",
+     "km": "ភាសាចិន",
+     "status": "draft"
+    },
+    "langFr": {
+     "en": "French",
+     "km": "ភាសាបារាំង",
+     "status": "draft"
+    },
+    "langIt": {
+     "en": "Italian",
+     "km": "ភាសាអ៊ីតាលី",
+     "status": "draft"
+    },
+    "listenLoading": {
+     "en": "Loading the sound…",
+     "km": "កំពុងផ្ទុកសំឡេង…",
+     "status": "draft"
+    },
+    "listenDownload": {
+     "en": "Download ({size})",
+     "km": "ទាញយក ({size})",
      "status": "draft"
     }
    },

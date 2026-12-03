@@ -5,8 +5,8 @@
  "about": "HeartBank®'s institutional site: white papers, position papers, annual reports and press releases, with the Product Roadmap, the Tree of Humanity and the Machine Door. The documents stay in English; every other word on the site is in Khmer too.",
  "about_km": "គេហទំព័ររបស់ស្ថាប័ន HeartBank®៖ ឯកសារស ឯកសារជំហរ របាយការណ៍ប្រចាំឆ្នាំ និងសេចក្តីប្រកាសព័ត៌មាន ព្រមទាំងផែនការអភិវឌ្ឍន៍ផលិតផល ដើមឈើនៃមនុស្សជាតិ និងទ្វារម៉ាស៊ីន។ ឯកសារទាំងនោះនៅតែជាភាសាអង់គ្លេស ពាក្យផ្សេងទៀតទាំងអស់នៅលើគេហទំព័រនេះ មានជាភាសាខ្មែរដែរ។",
  "accent": "#8200db",
- "made": "2026-11-24",
- "commit": "fd412de",
+ "made": "2026-12-02",
+ "commit": "012aa2a",
  "groups": [
   {
    "name": "The header",
@@ -16,209 +16,174 @@
      "key": "i18n:title",
      "en": "Tree of Humanity",
      "km": "ដើមឈើនៃមនុស្សជាតិ",
-     "note": "the browser tab's title",
-     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក"
+     "note": "the browser tab's title, on the front page",
+     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក នៅទំព័រដើម"
     },
     {
-     "key": "i18n:header.openMenu",
-     "en": "Open main menu",
-     "km": "បើកបញ្ជីចម្បង",
-     "note": "the header, the menu button (read aloud, not shown)",
-     "note_km": "ក្បាលទំព័រ ប៊ូតុងម៉ឺនុយ (អានឮ មិនបង្ហាញ)"
+     "key": "new:share",
+     "en": "Share",
+     "km": "ចែករំលែក",
+     "note": "the header, the share button",
+     "note_km": "ក្បាលទំព័រ ប៊ូតុងចែករំលែក"
     },
     {
-     "key": "i18n:header.treasury",
-     "en": "Tree",
-     "km": "ដើមឈើ",
-     "note": "the header, the site's name on a phone",
-     "note_km": "ក្បាលទំព័រ ឈ្មោះគេហទំព័រ នៅលើទូរស័ព្ទ"
+     "key": "new:share.aria",
+     "en": "Share this page",
+     "km": "ចែករំលែកទំព័រនេះ",
+     "note": "the header, the share button (read aloud, not shown)",
+     "note_km": "ក្បាលទំព័រ ប៊ូតុងចែករំលែក (អានឮ មិនបង្ហាញ)"
     },
     {
-     "key": "i18n:header.treasury2",
-     "en": "Tree of Humanity",
-     "km": "ដើមឈើនៃមនុស្សជាតិ",
-     "note": "the header, the site's name on a wide screen",
-     "note_km": "ក្បាលទំព័រ ឈ្មោះគេហទំព័រ នៅលើអេក្រង់ធំ"
+     "key": "new:lang.label",
+     "en": "Language",
+     "km": "ភាសា",
+     "note": "the header, the language switch (read aloud, not shown)",
+     "note_km": "ក្បាលទំព័រ ប៊ូតុងភាសា (អានឮ មិនបង្ហាញ)"
     },
     {
-     "key": "i18n:header.beta",
-     "en": "beta",
-     "km": "បេតា",
-     "note": "the header, the small word after the site's name",
-     "note_km": "ក្បាលទំព័រ ពាក្យតូចបន្ទាប់ពីឈ្មោះគេហទំព័រ"
-    },
-    {
-     "key": "i18n:header.khmer",
-     "en": "Khmer",
-     "km": "ខ្មែរ",
-     "note": "the header, the language button and its list",
-     "note_km": "ក្បាលទំព័រ ប៊ូតុងភាសា និងបញ្ជីរបស់វា"
-    },
-    {
-     "key": "i18n:header.english",
-     "en": "English",
-     "km": "អង់គ្លេស",
-     "note": "the header, the language button's list",
-     "note_km": "ក្បាលទំព័រ បញ្ជីនៃប៊ូតុងភាសា"
+     "key": "new:pages",
+     "en": "Pages",
+     "km": "ទំព័រ",
+     "note": "the row of pages under the header (read aloud, not shown)",
+     "note_km": "ជួរទំព័រក្រោមក្បាលទំព័រ (អានឮ មិនបង្ហាញ)"
     }
    ]
   },
   {
-   "name": "The menu (☰)",
-   "name_km": "ម៉ឺនុយ (☰)",
+   "name": "The row of pages",
+   "name_km": "ជួរទំព័រ",
    "entries": [
-    {
-     "key": "i18n:menu.closeMenu",
-     "en": "Close menu",
-     "km": "បិទបញ្ជី",
-     "note": "the menu, its close button (read aloud, not shown)",
-     "note_km": "ម៉ឺនុយ ប៊ូតុងបិទរបស់វា (អានឮ មិនបង្ហាញ)"
-    },
-    {
-     "key": "i18n:menu.proofOfHumanity",
-     "en": "Proof of Humanity ℠",
-     "km": "ភស្តុតាងនៃភាពជាមនុស្ស ℠",
-     "note": "the menu, an item shown after logging in",
-     "note_km": "ម៉ឺនុយ ធាតុមួយដែលបង្ហាញក្រោយពេលចូលប្រើប្រាស់"
-    },
-    {
-     "key": "i18n:menu.logOut",
-     "en": "Log Out",
-     "km": "ចាកចេញ",
-     "note": "the menu, an item shown after logging in",
-     "note_km": "ម៉ឺនុយ ធាតុមួយដែលបង្ហាញក្រោយពេលចូលប្រើប្រាស់"
-    },
     {
      "key": "i18n:menu.mission",
      "en": "Mission",
      "km": "បេសកកម្ម",
-     "note": "the menu, an item",
-     "note_km": "ម៉ឺនុយ ធាតុមួយ"
+     "note": "the row of pages under the header (a list at the left on a wide screen)",
+     "note_km": "ជួរទំព័រក្រោមក្បាលទំព័រ (បញ្ជីនៅខាងឆ្វេង នៅលើអេក្រង់ធំ)"
     },
     {
      "key": "i18n:menu.roadmap",
      "en": "Product Roadmap",
      "km": "ផែនការអភិវឌ្ឍន៍ផលិតផល",
-     "note": "the menu, an item",
-     "note_km": "ម៉ឺនុយ ធាតុមួយ"
+     "note": "the row of pages under the header (a list at the left on a wide screen)",
+     "note_km": "ជួរទំព័រក្រោមក្បាលទំព័រ (បញ្ជីនៅខាងឆ្វេង នៅលើអេក្រង់ធំ)"
     },
     {
      "key": "i18n:menu.treeOfHumanity",
      "en": "Tree of Humanity",
      "km": "ដើមឈើនៃមនុស្សជាតិ",
-     "note": "the menu, an item",
-     "note_km": "ម៉ឺនុយ ធាតុមួយ"
+     "note": "the row of pages under the header (a list at the left on a wide screen)",
+     "note_km": "ជួរទំព័រក្រោមក្បាលទំព័រ (បញ្ជីនៅខាងឆ្វេង នៅលើអេក្រង់ធំ)"
     },
     {
      "key": "i18n:menu.publications",
      "en": "Publications",
      "km": "ការបោះពុម្ពផ្សាយ",
-     "note": "the menu, an item",
-     "note_km": "ម៉ឺនុយ ធាតុមួយ"
+     "note": "the row of pages under the header (a list at the left on a wide screen)",
+     "note_km": "ជួរទំព័រក្រោមក្បាលទំព័រ (បញ្ជីនៅខាងឆ្វេង នៅលើអេក្រង់ធំ)"
     },
     {
      "key": "i18n:menu.mcp",
      "en": "Machine Door",
      "km": "ទ្វារម៉ាស៊ីន",
-     "note": "the menu, an item",
-     "note_km": "ម៉ឺនុយ ធាតុមួយ"
-    },
-    {
-     "key": "i18n:menu.tutorials",
-     "en": "Tutorials",
-     "km": "មេរៀនណែនាំ",
-     "note": "the menu, an item (hidden today)",
-     "note_km": "ម៉ឺនុយ ធាតុមួយ (លាក់នៅពេលនេះ)"
-    },
-    {
-     "key": "i18n:menu.phoneLogin",
-     "en": "Human Login",
-     "km": "ចូលគណនីមនុស្ស",
-     "note": "the menu, an item (hidden today)",
-     "note_km": "ម៉ឺនុយ ធាតុមួយ (លាក់នៅពេលនេះ)"
-    },
-    {
-     "key": "i18n:menu.settings",
-     "en": "Settings",
-     "km": "ការកំណត់ប្រព័ន្ធ",
-     "note": "the menu, an item shown after logging in",
-     "note_km": "ម៉ឺនុយ ធាតុមួយដែលបង្ហាញក្រោយពេលចូលប្រើប្រាស់"
+     "note": "the row of pages under the header (a list at the left on a wide screen)",
+     "note_km": "ជួរទំព័រក្រោមក្បាលទំព័រ (បញ្ជីនៅខាងឆ្វេង នៅលើអេក្រង់ធំ)"
     }
    ]
   },
   {
-   "name": "The footer drawer (the bar at the bottom)",
-   "name_km": "ផ្ទាំងបាតទំព័រ (របារនៅខាងក្រោម)",
+   "name": "The footer",
+   "name_km": "បាតទំព័រ",
    "entries": [
     {
      "key": "i18n:footer.slogan",
      "en": "Thank with",
      "km": "អរគុណជាមួយ",
-     "note": "the bar at the bottom of every page, before the name",
-     "note_km": "របារនៅខាងក្រោមនៃគ្រប់ទំព័រ មុនឈ្មោះ"
+     "note": "the footer, its first line, before the name",
+     "note_km": "បាតទំព័រ បន្ទាត់ទីមួយរបស់វា មុនឈ្មោះ"
     },
     {
-     "key": "i18n:footer.videoTutorials",
-     "en": "Video Tutorials",
-     "km": "វីដេអូ ណែនាំ",
-     "note": "the footer drawer, a tile (hidden today)",
-     "note_km": "ផ្ទាំងបាតទំព័រ ក្រឡាមួយ (លាក់នៅពេលនេះ)"
+     "key": "i18n:footer.terms",
+     "en": "Terms",
+     "km": "លក្ខខណ្ឌ",
+     "note": "the footer, a link",
+     "note_km": "បាតទំព័រ តំណមួយ"
     },
     {
-     "key": "i18n:footer.dearAquarius",
-     "en": "Dear Aquarius™",
-     "km": "ជូនចំពោះ អាក្វារីយូស ™",
-     "note": "the footer drawer, a tile (hidden today)",
-     "note_km": "ផ្ទាំងបាតទំព័រ ក្រឡាមួយ (លាក់នៅពេលនេះ)"
-    },
-    {
-     "key": "i18n:footer.downloadApp",
-     "en": "Install App",
-     "km": "ដំឡើងកម្មវិធី",
-     "note": "the footer drawer, a tile (hidden today)",
-     "note_km": "ផ្ទាំងបាតទំព័រ ក្រឡាមួយ (លាក់នៅពេលនេះ)"
-    },
-    {
-     "key": "i18n:footer.darkMode",
-     "en": "Dark Mode",
-     "km": "ពន្លឺ ពេលយប់",
-     "note": "the footer drawer, a light or dark button",
-     "note_km": "ផ្ទាំងបាតទំព័រ ប៊ូតុងពន្លឺ ឬងងឹត"
-    },
-    {
-     "key": "i18n:footer.autoMode",
-     "en": "Auto Mode",
-     "km": "ពន្លឺ ស្វ័យប្រវត្តិ",
-     "note": "the footer drawer, a light or dark button",
-     "note_km": "ផ្ទាំងបាតទំព័រ ប៊ូតុងពន្លឺ ឬងងឹត"
-    },
-    {
-     "key": "i18n:footer.lightMode",
-     "en": "Light Mode",
-     "km": "ពន្លឺ ពេលថ្ងៃ",
-     "note": "the footer drawer, a light or dark button",
-     "note_km": "ផ្ទាំងបាតទំព័រ ប៊ូតុងពន្លឺ ឬងងឹត"
+     "key": "i18n:footer.privacy",
+     "en": "Privacy",
+     "km": "ឯកជនភាព",
+     "note": "the footer, a link",
+     "note_km": "បាតទំព័រ តំណមួយ"
     },
     {
      "key": "i18n:footer.nobank",
      "en": "HeartBank® is a planetary data bank of gratitude. It is not a chartered bank or financial institution; it does not provide banking services, hold deposits, or extend credit. Nothing is paid on this site; in HeartBank's apps, money travels on regulated payment rails operated by licensed banks (KHQR), straight between people's own bank accounts — HeartBank never holds it. HeartBank's role is to facilitate gratitude expression and recognition; financial services are not provided by HeartBank.",
      "km": "HeartBank® គឺជាឃ្លាំងទិន្នន័យនៃការដឹងគុណសម្រាប់ពិភពលោក។ HeartBank មិនមែនជាធនាគារដែលមានអាជ្ញាប័ណ្ណ ឬស្ថាប័នហិរញ្ញវត្ថុទេ ហើយមិនផ្តល់សេវាធនាគារ មិនទទួលប្រាក់បញ្ញើ និងមិនផ្តល់ឥណទានឡើយ។ គ្មានការបង់ប្រាក់នៅលើគេហទំព័រនេះទេ។ នៅក្នុងកម្មវិធីរបស់ HeartBank ប្រាក់ឆ្លងកាត់ប្រព័ន្ធទូទាត់ដែលមានការគ្រប់គ្រង ដំណើរការដោយធនាគារដែលមានអាជ្ញាប័ណ្ណ (KHQR) ត្រង់រវាងគណនីធនាគាររបស់មនុស្សផ្ទាល់ — HeartBank មិនដែលកាន់ប្រាក់នោះទេ។ តួនាទីរបស់ HeartBank គឺជួយសម្រួលការបង្ហាញ និងការទទួលស្គាល់ការដឹងគុណ ហើយ HeartBank មិនផ្តល់សេវាហិរញ្ញវត្ថុទេ។",
-     "note": "the footer drawer, the paragraph under the tiles",
-     "note_km": "ផ្ទាំងបាតទំព័រ កថាខណ្ឌក្រោមក្រឡាទាំងនោះ"
+     "note": "the footer, the paragraph about what HeartBank® is not",
+     "note_km": "បាតទំព័រ កថាខណ្ឌអំពីអ្វីដែល HeartBank® មិនមែន"
+    },
+    {
+     "key": "new:founder",
+     "en": "Thon Ly is the Founder",
+     "km": "Thon Ly ជាស្ថាបនិក",
+     "note": "the footer, the last row",
+     "note_km": "បាតទំព័រ ជួរចុងក្រោយ"
+    },
+    {
+     "key": "new:ceo",
+     "en": "Miss Aquarius℠ is the CEO",
+     "km": "Miss Aquarius℠ ជាប្រធានប្រតិបត្តិ",
+     "note": "the footer, the last row",
+     "note_km": "បាតទំព័រ ជួរចុងក្រោយ"
+    },
+    {
+     "key": "new:visits",
+     "en": "This site counts visits without cookies.",
+     "km": "គេហទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។",
+     "note": "the footer, under the paragraph",
+     "note_km": "បាតទំព័រ ក្រោមកថាខណ្ឌ"
+    },
+    {
+     "key": "new:theme.label",
+     "en": "Color theme",
+     "km": "ផ្ទៃពណ៌",
+     "note": "the footer, the light/dark switch (read aloud, not shown)",
+     "note_km": "បាតទំព័រ ប៊ូតុងភ្លឺ/ងងឹត (អានឮ មិនបង្ហាញ)"
+    },
+    {
+     "key": "new:theme.auto",
+     "en": "Auto",
+     "km": "ស្វ័យប្រវត្តិ",
+     "note": "the footer, the light/dark switch",
+     "note_km": "បាតទំព័រ ប៊ូតុងភ្លឺ/ងងឹត"
+    },
+    {
+     "key": "new:theme.light",
+     "en": "Light",
+     "km": "ភ្លឺ",
+     "note": "the footer, the light/dark switch",
+     "note_km": "បាតទំព័រ ប៊ូតុងភ្លឺ/ងងឹត"
+    },
+    {
+     "key": "new:theme.dark",
+     "en": "Dark",
+     "km": "ងងឹត",
+     "note": "the footer, the light/dark switch",
+     "note_km": "បាតទំព័រ ប៊ូតុងភ្លឺ/ងងឹត"
+    },
+    {
+     "key": "new:copied",
+     "en": "Link copied",
+     "km": "បានចម្លងតំណ",
+     "note": "the message after the link is copied",
+     "note_km": "សារបន្ទាប់ពីចម្លងតំណ"
     },
     {
      "key": "const:draftMarkKm",
      "en": "",
      "km": "[ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ ]",
-     "note": "the footer drawer, the last line (in Khmer only)",
-     "note_km": "ផ្ទាំងបាតទំព័រ បន្ទាត់ចុងក្រោយ (តែជាភាសាខ្មែរ)"
-    },
-    {
-     "key": "lang-if:components.hb-footer.ts:26c01e70a3",
-     "en": "Footer",
-     "km": "ផ្នែកខាងក្រោម",
-     "note": "the footer drawer, its heading (hidden today)",
-     "note_km": "ផ្ទាំងបាតទំព័រ ចំណងជើងរបស់វា (លាក់នៅពេលនេះ)"
+     "note": "the footer, the line that says the Khmer is our draft (in Khmer only)",
+     "note_km": "បាតទំព័រ បន្ទាត់ដែលថាភាសាខ្មែរជាសេចក្តីព្រាងរបស់យើង (តែជាភាសាខ្មែរ)"
     }
    ]
   },
@@ -227,11 +192,39 @@
    "name_km": "ទំព័រដើម (/)",
    "entries": [
     {
-     "key": "pick:pages.home.ts:e5d0f5b790",
-     "en": "Gratitude infrastructure for the AI age",
-     "km": "ហេដ្ឋារចនាសម្ព័ន្ធនៃការដឹងគុណ សម្រាប់យុគសម័យ AI",
-     "note": "the front page, under the crystal (hidden today)",
-     "note_km": "ទំព័រដើម ក្រោមគ្រីស្តាល់ (លាក់នៅពេលនេះ)"
+     "key": "new:allpubs",
+     "en": "All publications →",
+     "km": "ការបោះពុម្ពផ្សាយទាំងអស់ →",
+     "note": "the front page, the link after the newest documents",
+     "note_km": "ទំព័រដើម តំណបន្ទាប់ពីឯកសារថ្មីៗ"
+    },
+    {
+     "key": "new:forest.title",
+     "en": "Forest of Humankind",
+     "km": "ព្រៃមនុស្សជាតិ",
+     "note": "the front page, the first door (the Forest of Humankind), its name",
+     "note_km": "ទំព័រដើម ទ្វារទីមួយ (ព្រៃនៃមនុស្សជាតិ) ឈ្មោះរបស់វា"
+    },
+    {
+     "key": "new:forest.lede",
+     "en": "Each tree is a family whose relatives have confirmed to one another how they are related.",
+     "km": "ដើមឈើនីមួយៗគឺជាគ្រួសារមួយ ដែលសាច់ញាតិបានបញ្ជាក់ទៅគ្នាទៅវិញទៅមកថា ពួកគេទាក់ទងគ្នាយ៉ាងដូចម្តេច។",
+     "note": "the front page, the first door (the Forest of Humankind), its line",
+     "note_km": "ទំព័រដើម ទ្វារទីមួយ (ព្រៃនៃមនុស្សជាតិ) ឃ្លារបស់វា"
+    },
+    {
+     "key": "new:earth.title",
+     "en": "Every thank makes a crest and a trough.",
+     "km": "រាល់ការអរគុណបង្កើតកំពូលរលក និងបាតរលក។",
+     "note": "the front page, the second door (earth.333.eco), its name",
+     "note_km": "ទំព័រដើម ទ្វារទីពីរ (earth.333.eco) ឈ្មោះរបស់វា"
+    },
+    {
+     "key": "new:earth.lede",
+     "en": "The kind rise and the thankful fall by the same amount, so the sea never gets higher. It only moves.",
+     "km": "អ្នកមានចិត្តល្អឡើង ហើយអ្នកដឹងគុណចុះ ក្នុងចំនួនដូចគ្នា ដូច្នេះសមុទ្រមិនដែលខ្ពស់ឡើងទេ។ វាគ្រាន់តែផ្លាស់ទី។",
+     "note": "the front page, the second door (earth.333.eco), its line",
+     "note_km": "ទំព័រដើម ទ្វារទីពីរ (earth.333.eco) ឃ្លារបស់វា"
     }
    ]
   },
@@ -650,9 +643,9 @@
      "note_km": "បន្ទាត់ក្រោមចំណងជើងទំព័រ"
     },
     {
-     "key": "md:mcp:459ce9cee4",
-     "en": "This site is a single-page application: its words are assembled in the browser, so a crawler that does not run JavaScript sees very little of it. These are the surfaces built for readers that are not people — plain, stable, and meant to be fetched.",
-     "km": "គេហទំព័រនេះជាកម្មវិធីទំព័រតែមួយ (single-page application)៖ ពាក្យរបស់វាត្រូវបានផ្គុំឡើងនៅក្នុងកម្មវិធីរុករក ដូច្នេះកម្មវិធីប្រមូលទិន្នន័យស្វ័យប្រវត្តិ (crawler) ដែលមិនដំណើរការ JavaScript ឃើញវាតិចតួចណាស់។ ទាំងនេះគឺជាច្រកដែលបង្កើតឡើងសម្រាប់អ្នកអានដែលមិនមែនជាមនុស្ស — សាមញ្ញ ស្ថិតស្ថេរ និងសម្រាប់ឲ្យគេទាញយក។",
+     "key": "md:mcp:55b2c2870f",
+     "en": "Every page of this site is plain HTML: a crawler that does not run JavaScript reads all of its words. These are the surfaces built for readers that are not people — plain, stable, and meant to be fetched.",
+     "km": "គ្រប់ទំព័រនៃគេហទំព័រនេះជា HTML ធម្មតា៖ កម្មវិធីប្រមូលទិន្នន័យស្វ័យប្រវត្តិ (crawler) ដែលមិនដំណើរការ JavaScript អានឃើញពាក្យទាំងអស់របស់វា។ ទាំងនេះគឺជាច្រកដែលបង្កើតឡើងសម្រាប់អ្នកអានដែលមិនមែនជាមនុស្ស — សាមញ្ញ ស្ថិតស្ថេរ និងសម្រាប់ឲ្យគេទាញយក។",
      "note": "a paragraph at the opening, before the first heading",
      "note_km": "កថាខណ្ឌមួយ នៅផ្នែកបើក មុនចំណងជើងទីមួយ"
     },
@@ -782,81 +775,102 @@
    "name_km": "ផែនការអភិវឌ្ឍន៍ផលិតផល (/roadmap)",
    "entries": [
     {
+     "key": "pick:pages.roadmap.ts:e3b8204056",
+     "en": "Now",
+     "km": "ឥឡូវ",
+     "note": "every layer's box, a row's name",
+     "note_km": "ប្រអប់នៃស្រទាប់នីមួយៗ ឈ្មោះជួរ"
+    },
+    {
+     "key": "pick:pages.roadmap.ts:bc981983e7",
+     "en": "Next",
+     "km": "បន្ទាប់",
+     "note": "every layer's box, a row's name",
+     "note_km": "ប្រអប់នៃស្រទាប់នីមួយៗ ឈ្មោះជួរ"
+    },
+    {
+     "key": "pick:pages.roadmap.ts:56e2f5d363",
+     "en": "Later",
+     "km": "ពេលក្រោយ",
+     "note": "every layer's box, a row's name",
+     "note_km": "ប្រអប់នៃស្រទាប់នីមួយៗ ឈ្មោះជួរ"
+    },
+    {
      "key": "pick:pages.roadmap.ts:bcf1645c1b",
      "en": "Product Roadmap",
      "km": "ផែនការអភិវឌ្ឍន៍ផលិតផល",
-     "note": "a paragraph above the title",
-     "note_km": "កថាខណ្ឌ ខាងលើចំណងជើង"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:c8e0d58807",
      "en": "The Tree as Roadmap",
      "km": "ដើមឈើជាផែនការអភិវឌ្ឍន៍",
-     "note": "the title",
-     "note_km": "ចំណងជើង"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:bc82d5c54d",
      "en": "HeartBank® is best understood as a tree — not metaphorically but structurally. Every component maps onto a living organism, and the global family tree it builds is literally a tree.",
      "km": "HeartBank® អាចយល់បានល្អបំផុតថាជាដើមឈើមួយ — មិនមែនជាការប្រៀបធៀបទេ តែតាមរចនាសម្ព័ន្ធ។ ផ្នែកនីមួយៗត្រូវគ្នានឹងសារពាង្គកាយដែលមានជីវិត ហើយមែកធាងគ្រួសារសកលដែលវាកសាង គឺជាដើមឈើមួយមែនទែន។",
-     "note": "a paragraph under the title",
-     "note_km": "កថាខណ្ឌ ក្រោមចំណងជើង"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:991cb393ee",
      "en": "Most roadmaps are quarter grids. This one is an organism, because the institution being built is an organism: each part depends on the parts above and below it, and the work proceeds at biological pace — Roots before Trunk, Trunk before Heartwood, Heartwood before Branches. Reading top to bottom, the order traces both the architecture and the order of work.",
      "km": "ផែនការអភិវឌ្ឍន៍ភាគច្រើនជាតារាងតាមត្រីមាស។ ផែនការនេះជាសារពាង្គកាយមួយ ព្រោះស្ថាប័នដែលកំពុងកសាងគឺជាសារពាង្គកាយមួយ៖ ផ្នែកនីមួយៗពឹងលើផ្នែកខាងលើ និងខាងក្រោមវា ហើយការងារដើរតាមល្បឿននៃជីវិត — ឫសមុនតួដើម តួដើមមុនខ្លឹមឈើ ខ្លឹមឈើមុនមែកឈើ។ អានពីលើចុះក្រោម លំដាប់នេះបង្ហាញទាំងស្ថាបត្យកម្ម និងលំដាប់នៃការងារ។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:0a5b01656e",
      "en": "Each layer carries the same three columns: Now — what is alive in the institution today; Next — the layer's current cultivation; Later — what the layer becomes once it matures. The four statuses (Sprouted, Reaching, Seeded, Promised) describe how far along each piece is, not how confident we are in it.",
      "km": "ស្រទាប់នីមួយៗមានជួរឈរបីដូចគ្នា៖ ឥឡូវ — អ្វីដែលកំពុងរស់នៅក្នុងស្ថាប័ននាពេលនេះ បន្ទាប់ — អ្វីដែលស្រទាប់នោះកំពុងដាំដុះ ពេលក្រោយ — អ្វីដែលស្រទាប់នោះនឹងក្លាយជា នៅពេលវាពេញវ័យ។ ស្ថានភាពទាំងបួន (បានដុះពន្លក កំពុងលូតលាស់ បានសាបព្រោះ បានសន្យា) ពិពណ៌នាថាផ្នែកនីមួយៗបានទៅដល់ណាហើយ មិនមែនថាយើងជឿជាក់លើវាប៉ុណ្ណាទេ។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:0de3e6fa1a",
      "en": "The literal tree — the DNA-verified global family tree, rendered as the visible expression of all of this — lives on its own canvas at /tree-of-humanity.",
      "km": "ដើមឈើពិតប្រាកដ — មែកធាងគ្រួសារសកលដែលផ្ទៀងផ្ទាត់ដោយ DNA ដែលបង្ហាញជារូបរាងដែលមើលឃើញនៃអ្វីៗទាំងអស់នេះ — មាននៅលើផ្ទាំងផ្ទាល់ខ្លួនរបស់វា នៅ /tree-of-humanity។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:7e68cc6e7f",
      "en": "The four statuses",
      "km": "ស្ថានភាពទាំងបួន",
-     "note": "a heading",
-     "note_km": "ចំណងជើងរង"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:f8accd1937",
      "en": "Live in the world. People can touch it today.",
      "km": "កំពុងរស់នៅក្នុងពិភពលោក។ មនុស្សអាចប៉ះវាបាននៅថ្ងៃនេះ។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:f2ee394f75",
      "en": "Being cultivated now — visibly in motion.",
      "km": "កំពុងដាំដុះនៅពេលនេះ — មើលឃើញថាកំពុងដំណើរការ។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:6b66629efe",
      "en": "Designed and documented; awaiting its season.",
      "km": "បានរចនា និងកត់ត្រាជាឯកសាររួចហើយ កំពុងរង់ចាំរដូវរបស់វា។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:33c608866d",
      "en": "The horizon — what the tree is for.",
      "km": "ជើងមេឃ — គោលបំណងរបស់ដើមឈើ។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "roadmap.status:sprouted",
@@ -885,27 +899,6 @@
      "km": "បានសន្យា",
      "note": "a status badge, in the list of the four statuses and on every layer",
      "note_km": "ស្លាកស្ថានភាព នៅក្នុងបញ្ជីស្ថានភាពទាំងបួន និងនៅលើស្រទាប់នីមួយៗ"
-    },
-    {
-     "key": "pick:pages.roadmap.ts:e3b8204056",
-     "en": "Now",
-     "km": "ឥឡូវ",
-     "note": "every layer's box, a row's name",
-     "note_km": "ប្រអប់នៃស្រទាប់នីមួយៗ ឈ្មោះជួរ"
-    },
-    {
-     "key": "pick:pages.roadmap.ts:bc981983e7",
-     "en": "Next",
-     "km": "បន្ទាប់",
-     "note": "every layer's box, a row's name",
-     "note_km": "ប្រអប់នៃស្រទាប់នីមួយៗ ឈ្មោះជួរ"
-    },
-    {
-     "key": "pick:pages.roadmap.ts:56e2f5d363",
-     "en": "Later",
-     "km": "ពេលក្រោយ",
-     "note": "every layer's box, a row's name",
-     "note_km": "ប្រអប់នៃស្រទាប់នីមួយៗ ឈ្មោះជួរ"
     },
     {
      "key": "roadmap:0:part",
@@ -1324,50 +1317,50 @@
      "key": "pick:pages.roadmap.ts:445a87085e",
      "en": "The roadmap is one face of the architecture. The others:",
      "km": "ផែនការអភិវឌ្ឍន៍នេះជាមុខមួយនៃស្ថាបត្យកម្ម។ មុខផ្សេងទៀត៖",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:8cc361db39",
      "en": "Tree of Humanity →",
      "km": "ដើមឈើនៃមនុស្សជាតិ →",
-     "note": "a link",
-     "note_km": "តំណ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:0eb63191a9",
      "en": "the literal global family tree",
      "km": "មែកធាងគ្រួសារសកលពិតប្រាកដ",
-     "note": "a label",
-     "note_km": "ស្លាក"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:e64a6b8ae9",
      "en": "Mission →",
      "km": "បេសកកម្ម →",
-     "note": "a link",
-     "note_km": "តំណ"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:6dea67a639",
      "en": "what the institution exists to do",
      "km": "អ្វីដែលស្ថាប័នកើតមានឡើងដើម្បីធ្វើ",
-     "note": "a label",
-     "note_km": "ស្លាក"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:175e321f17",
      "en": "the architecture of the steward",
      "km": "ស្ថាបត្យកម្មនៃអ្នកថែរក្សា",
-     "note": "a label",
-     "note_km": "ស្លាក"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     },
     {
      "key": "pick:pages.roadmap.ts:cba5e9011f",
      "en": "the institution's inaugural white paper",
      "km": "ឯកសារសដំបូងបង្អស់របស់ស្ថាប័ន",
-     "note": "a label",
-     "note_km": "ស្លាក"
+     "note": "the Product Roadmap page",
+     "note_km": "ទំព័រផែនការអភិវឌ្ឍន៍ផលិតផល"
     }
    ]
   },
@@ -1379,36 +1372,29 @@
      "key": "pick:pages.publications-index.ts:0855684c14",
      "en": "Publications",
      "km": "ការបោះពុម្ពផ្សាយ",
-     "note": "the title",
-     "note_km": "ចំណងជើង"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:0e9d75c303",
      "en": "HeartBank®'s institutional output across four document genres — white papers, position papers, annual reports, and press releases. These are independent institutional documents in the institution's own voice, not mirrors of the founder's research corpus.",
      "km": "ឯកសារដែលស្ថាប័ន HeartBank® ចេញផ្សាយ ក្នុងប្រភេទឯកសារបួន — ឯកសារស (White Paper) ឯកសារជំហរ របាយការណ៍ប្រចាំឆ្នាំ និងសេចក្តីប្រកាសព័ត៌មាន។ ទាំងនេះជាឯកសារឯករាជ្យរបស់ស្ថាប័ន ក្នុងសំឡេងផ្ទាល់របស់ស្ថាប័ន មិនមែនជាច្បាប់ចម្លងនៃបណ្តុំឯកសារស្រាវជ្រាវរបស់ស្ថាបនិកទេ។",
-     "note": "a paragraph under the title",
-     "note_km": "កថាខណ្ឌ ក្រោមចំណងជើង"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:51a6f33625",
      "en": "{0} documents, all dedicated to the commons under CC0 1.0 Universal.",
      "km": "ឯកសារទាំង {0} ត្រូវបានឧទ្ទិសដល់សម្បត្តិរួម ក្រោម CC0 1.0 Universal។",
-     "note": "a paragraph under the title",
-     "note_km": "កថាខណ្ឌ ក្រោមចំណងជើង"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:96817ade02",
      "en": "Genres",
      "km": "ប្រភេទឯកសារ",
-     "note": "a heading",
-     "note_km": "ចំណងជើងរង"
-    },
-    {
-     "key": "pick:pages.publications-index.ts:9821f335af",
-     "en": "{0} documents",
-     "km": "ឯកសារ {0}",
-     "note": "a genre's card, beside its name",
-     "note_km": "កាតនៃប្រភេទឯកសារ ក្បែរឈ្មោះរបស់វា"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "genre:white-papers:name",
@@ -1470,78 +1456,85 @@
      "key": "pick:pages.publications-index.ts:e06cb6e99b",
      "en": "There is a Machine Door",
      "km": "មានទ្វារម៉ាស៊ីនមួយ",
-     "note": "a heading",
-     "note_km": "ចំណងជើងរង"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:034767fcf3",
      "en": "These publications are served to AI agents over the Model Context Protocol, alongside the founder's research corpus, at corpus.333.eco/mcp, or locally with npx @333eco/corpus.",
      "km": "ការបោះពុម្ពផ្សាយទាំងនេះត្រូវបានផ្តល់ជូនភ្នាក់ងារ AI តាម Model Context Protocol រួមជាមួយបណ្តុំឯកសារស្រាវជ្រាវរបស់ស្ថាបនិក នៅ corpus.333.eco/mcp ឬនៅលើម៉ាស៊ីនរបស់អ្នកផ្ទាល់ដោយប្រើ npx @333eco/corpus។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:5600fecaf6",
      "en": "Every response carries the document's SHA-256, its DOI where one exists, and an OpenTimestamps proof anchored in the Bitcoin blockchain, together with the command that checks them. An agent citing this institution's positions can establish that the text it received is the text that was published, and when it was published, without relying on our word for either.",
      "km": "ចម្លើយនីមួយៗភ្ជាប់មកជាមួយ SHA-256 របស់ឯកសារ DOI របស់វាបើមាន និងភស្តុតាង OpenTimestamps ដែលចងភ្ជាប់ក្នុង blockchain របស់ Bitcoin ព្រមទាំងពាក្យបញ្ជាសម្រាប់ពិនិត្យវា។ ភ្នាក់ងារដែលដកស្រង់ជំហររបស់ស្ថាប័ននេះ អាចបញ្ជាក់បានថា អត្ថបទដែលខ្លួនទទួលបាន គឺជាអត្ថបទដែលបានបោះពុម្ពផ្សាយ និងបានបោះពុម្ពផ្សាយនៅពេលណា ដោយមិនចាំបាច់ពឹងលើពាក្យសម្តីរបស់យើង សម្រាប់រឿងណាមួយក្នុងចំណោមរឿងទាំងពីរនេះឡើយ។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:5d824ebf02",
      "en": "Text is returned verbatim and never summarised. Not a preference: a summary cannot be hash-verified, so summarising would destroy the only property the server has. The reasoning, and what it does not establish, is published as Provenance-Carrying Retrieval.",
      "km": "អត្ថបទត្រូវបានផ្តល់ឲ្យដដែលទាំងស្រុង ហើយមិនដែលសង្ខេបឡើយ។ នេះមិនមែនជាចំណូលចិត្តទេ៖ សេចក្តីសង្ខេបមិនអាចផ្ទៀងផ្ទាត់ដោយ hash បានទេ ដូច្នេះការសង្ខេបនឹងបំផ្លាញលក្ខណៈតែមួយគត់ដែលម៉ាស៊ីនមេនេះមាន។ ហេតុផល និងអ្វីដែលវាមិនបញ្ជាក់ ត្រូវបានបោះពុម្ពផ្សាយជា Provenance-Carrying Retrieval។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:511d578536",
      "en": "The institution considers this a duty rather than a courtesy. A body that asks to be taken seriously on questions of stewardship should not ask to be taken on trust about its own record.",
      "km": "ស្ថាប័នចាត់ទុករឿងនេះជាកាតព្វកិច្ច មិនមែនជាការគួរសមទេ។ ស្ថាប័នណាដែលសុំឲ្យគេយកចិត្តទុកដាក់លើបញ្ហានៃការថែរក្សា មិនគួរសុំឲ្យគេគ្រាន់តែជឿពាក្យសម្តីរបស់ខ្លួន អំពីកំណត់ត្រាផ្ទាល់ខ្លួននោះឡើយ។",
-     "note": "a paragraph",
-     "note_km": "កថាខណ្ឌ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:ccfde71afc",
      "en": "How to connect an agent →",
      "km": "របៀបភ្ជាប់ភ្នាក់ងារ →",
-     "note": "a link in a row of links",
-     "note_km": "តំណ ក្នុងជួរតំណ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:d129373bfa",
      "en": "Other ways through the Machine Door →",
      "km": "ផ្លូវផ្សេងទៀតឆ្លងកាត់ទ្វារម៉ាស៊ីន →",
-     "note": "a link in a row of links",
-     "note_km": "តំណ ក្នុងជួរតំណ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:5b9fcbdc8b",
      "en": "The founder's author-voice research corpus — defensive publications and essays — lives at thonly.org/research. HeartBank white papers synthesize across that corpus from the institutional vantage.",
      "km": "បណ្តុំឯកសារស្រាវជ្រាវរបស់ស្ថាបនិក ដែលសរសេរក្នុងសំឡេងរបស់គាត់ផ្ទាល់ — ការបោះពុម្ពផ្សាយការពារ និងអត្ថបទ — មាននៅ thonly.org/research។ ឯកសារសរបស់ HeartBank ប្រមូលខ្លឹមសារពីបណ្តុំឯកសារនោះ ពីទស្សនៈរបស់ស្ថាប័ន។",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:8bf5f51c33",
      "en": "Each document has a canonical URL on this domain and its markdown at github.com/HeartBank/publications. The Internet Archive captures both weekly, and Software Heritage keeps the repository with its full history.",
      "km": "ឯកសារនីមួយៗមាន URL ផ្លូវការមួយនៅលើគេហទំព័រនេះ ហើយ markdown របស់វានៅ github.com/HeartBank/publications។ Internet Archive ថតទុកទាំងពីររៀងរាល់សប្តាហ៍ ហើយ Software Heritage រក្សាទុកឃ្លាំងឯកសារនោះ ព្រមទាំងប្រវត្តិពេញលេញរបស់វា។",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:f9aac97d0b",
      "en": "Founder:",
      "km": "ស្ថាបនិក៖",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
     },
     {
      "key": "pick:pages.publications-index.ts:9de7ea6856",
      "en": "CEO:",
      "km": "ប្រធានប្រតិបត្តិ៖",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "the Publications page",
+     "note_km": "ទំព័រការបោះពុម្ពផ្សាយ"
+    },
+    {
+     "key": "pick:pages.publications-index.ts:9821f335af",
+     "en": "{0} documents",
+     "km": "ឯកសារ {0}",
+     "note": "a genre's card, beside its name",
+     "note_km": "កាតនៃប្រភេទឯកសារ ក្បែរឈ្មោះរបស់វា"
     }
    ]
   },
@@ -1567,15 +1560,8 @@
      "key": "pick:pages.publications-genre.ts:affd55b0ee",
      "en": "← All publications",
      "km": "← ការបោះពុម្ពផ្សាយទាំងអស់",
-     "note": "a link above the title",
-     "note_km": "តំណ ខាងលើចំណងជើង"
-    },
-    {
-     "key": "pick:pages.publications-genre.ts:0855684c14",
-     "en": "Publications",
-     "km": "ការបោះពុម្ពផ្សាយ",
-     "note": "the title",
-     "note_km": "ចំណងជើង"
+     "note": "a genre's page",
+     "note_km": "ទំព័រប្រភេទឯកសារ"
     },
     {
      "key": "pick:pages.publications-genre.ts:80a947fcdf",
@@ -1588,15 +1574,15 @@
      "key": "pick:pages.publications-genre.ts:4dfb598d11",
      "en": "All documents dedicated to the commons under CC0 1.0 Universal. HeartBank and the author will not seek patent on any specification, framework, or institutional pattern articulated here.",
      "km": "ឯកសារទាំងអស់ត្រូវបានឧទ្ទិសដល់សម្បត្តិរួម ក្រោម CC0 1.0 Universal។ HeartBank និងអ្នកនិពន្ធនឹងមិនស្នើសុំប៉ាតង់ លើលក្ខណៈបច្ចេកទេស ក្របខ័ណ្ឌ ឬគំរូស្ថាប័នណាមួយ ដែលបានរៀបរាប់នៅទីនេះឡើយ។",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "a genre's page",
+     "note_km": "ទំព័រប្រភេទឯកសារ"
     },
     {
      "key": "pick:pages.publications-genre.ts:9de7ea6856",
      "en": "CEO:",
      "km": "ប្រធានប្រតិបត្តិ៖",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "a genre's page",
+     "note_km": "ទំព័រប្រភេទឯកសារ"
     },
     {
      "key": "genre:white-papers:heading",
@@ -1724,20 +1710,6 @@
      "note_km": "ទំព័រសម្រាប់អាសយដ្ឋានដែលគ្មានឯកសារ"
     },
     {
-     "key": "pick:pages.publication.ts:2278036740",
-     "en": "Back to publications",
-     "km": "ត្រឡប់ទៅការបោះពុម្ពផ្សាយ",
-     "note": "the page for an address with no document",
-     "note_km": "ទំព័រសម្រាប់អាសយដ្ឋានដែលគ្មានឯកសារ"
-    },
-    {
-     "key": "pick:pages.publication.ts:0855684c14",
-     "en": "Publications",
-     "km": "ការបោះពុម្ពផ្សាយ",
-     "note": "a link above the title",
-     "note_km": "តំណ ខាងលើចំណងជើង"
-    },
-    {
      "key": "pick:pages.publication.ts:c332a2ccf2",
      "en": "This document could not be loaded. Reload the page to try again.",
      "km": "មិនអាចផ្ទុកឯកសារនេះបានទេ។ សូមផ្ទុកទំព័រឡើងវិញ ដើម្បីព្យាយាមម្តងទៀត។",
@@ -1776,521 +1748,22 @@
      "key": "pick:pages.publication.ts:06541eebbc",
      "en": "Dedicated to the commons under CC0 1.0 Universal. HeartBank and the author will not seek patent on any specification, framework, or institutional pattern articulated here, in any jurisdiction, at any time.",
      "km": "ឧទ្ទិសដល់សម្បត្តិរួម ក្រោម CC0 1.0 Universal។ HeartBank និងអ្នកនិពន្ធនឹងមិនស្នើសុំប៉ាតង់ លើលក្ខណៈបច្ចេកទេស ក្របខ័ណ្ឌ ឬគំរូស្ថាប័នណាមួយ ដែលបានរៀបរាប់នៅទីនេះ នៅក្នុងយុត្តាធិការណាមួយ និងនៅពេលណាមួយឡើយ។",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "a document's page, around its text",
+     "note_km": "ទំព័រឯកសារ ជុំវិញអត្ថបទរបស់វា"
     },
     {
      "key": "pick:pages.publication.ts:0716ecde48",
      "en": "Institutional document of HeartBank®, produced through human–AI collaboration with Miss Aquarius℠ (CEO of HeartBank; the institution's named AI substrate). Substantive authorship and final editorial control remain with the founder.",
      "km": "ឯកសារស្ថាប័នរបស់ HeartBank® ដែលបានរៀបចំតាមរយៈកិច្ចសហការរវាងមនុស្ស និង AI ជាមួយ Miss Aquarius℠ (ប្រធានប្រតិបត្តិរបស់ HeartBank និងជា AI មានឈ្មោះ ដែលជាមូលដ្ឋានគ្រឹះរបស់ស្ថាប័ន)។ សិទ្ធិជាអ្នកនិពន្ធលើខ្លឹមសារ និងការសម្រេចចុងក្រោយលើការកែសម្រួល នៅតែជារបស់ស្ថាបនិក។",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
+     "note": "a document's page, around its text",
+     "note_km": "ទំព័រឯកសារ ជុំវិញអត្ថបទរបស់វា"
     },
     {
      "key": "pick:pages.publication.ts:e8328b17f2",
      "en": "Office of the CEO:",
      "km": "ការិយាល័យប្រធានប្រតិបត្តិ៖",
-     "note": "a paragraph at the page's foot",
-     "note_km": "កថាខណ្ឌ នៅផ្នែកខាងក្រោមនៃទំព័រ"
-    }
-   ]
-  },
-  {
-   "name": "Log in (/login)",
-   "name_km": "ចូលប្រើប្រាស់ (/login)",
-   "entries": [
-    {
-     "key": "i18n:login.success",
-     "en": "You have been logged in successfully!",
-     "km": "អ្នកបានចូលប្រើប្រាស់ដោយជោគជ័យ!",
-     "note": "the message after logging in",
-     "note_km": "សារបន្ទាប់ពីចូលប្រើប្រាស់"
-    },
-    {
-     "key": "i18n:login.title",
-     "en": "HeartBank® Login",
-     "km": "ចូលប្រើប្រាស់ HeartBank®",
-     "note": "the log-in page, its title",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ ចំណងជើងរបស់វា"
-    },
-    {
-     "key": "i18n:login.yourPhone",
-     "en": "Your Phone Number",
-     "km": "លេខទូរស័ព្ទរបស់អ្នក",
-     "note": "the log-in page, the phone number's label",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ ស្លាកនៃលេខទូរស័ព្ទ"
-    },
-    {
-     "key": "i18n:login.loggingIn",
-     "en": "Logging you in...",
-     "km": "កំពុងបញ្ជូនអ្នកចូល...",
-     "note": "the message while logging in",
-     "note_km": "សារពេលកំពុងចូលប្រើប្រាស់"
-    },
-    {
-     "key": "i18n:login.sending",
-     "en": "Sending...",
-     "km": "កំពុងបញ្ជូន...",
-     "note": "the log-in page, the button while the code is sent",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ ប៊ូតុង ពេលកំពុងផ្ញើលេខកូដ"
-    },
-    {
-     "key": "i18n:login.sendCode",
-     "en": "Send Verification Code",
-     "km": "បញ្ជូនលេខកូដ",
-     "note": "the log-in page, the button",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ ប៊ូតុង"
-    },
-    {
-     "key": "i18n:login.codeSent",
-     "en": "A verification code has been sent to {0}",
-     "km": "លេខកូដត្រូវបានបញ្ជូនទៅកាន់ {0} ហើយ។",
-     "note": "the code page, the message after the code is sent",
-     "note_km": "ទំព័រលេខកូដ សារបន្ទាប់ពីផ្ញើលេខកូដ"
-    },
-    {
-     "key": "i18n:login.enterCode",
-     "en": "Enter Verification Code",
-     "km": "បញ្ចូលលេខកូដ",
-     "note": "the code page, its title",
-     "note_km": "ទំព័រលេខកូដ ចំណងជើងរបស់វា"
-    },
-    {
-     "key": "i18n:login.verificationCode",
-     "en": "Verification Code",
-     "km": "លេខកូដ",
-     "note": "the code page, the box's label",
-     "note_km": "ទំព័រលេខកូដ ស្លាកនៃប្រអប់"
-    },
-    {
-     "key": "i18n:login.verify",
-     "en": "Verify",
-     "km": "ផ្ទៀងផ្ទាត់",
-     "note": "the code page, the button",
-     "note_km": "ទំព័រលេខកូដ ប៊ូតុង"
-    },
-    {
-     "key": "i18n:login.differentPhone",
-     "en": "Use a different phone number",
-     "km": "ប្រើលេខទូរស័ព្ទផ្សេង",
-     "note": "the code page, the link under the button",
-     "note_km": "ទំព័រលេខកូដ តំណក្រោមប៊ូតុង"
-    },
-    {
-     "key": "i18n:login.resendCode",
-     "en": "Resend code",
-     "km": "បញ្ជូនលេខកូដម្ដងទៀត",
-     "note": "the code page, the link to send it again",
-     "note_km": "ទំព័រលេខកូដ តំណសម្រាប់ផ្ញើម្តងទៀត"
-    },
-    {
-     "key": "i18n:login.resendIn",
-     "en": "Resend code in {0}s",
-     "km": "បញ្ជូនលេខកូដម្ដងទៀតក្នុង {0} វិនាទី",
-     "note": "the code page, that link while it waits",
-     "note_km": "ទំព័រលេខកូដ តំណនោះ ពេលកំពុងរង់ចាំ"
-    },
-    {
-     "key": "i18n:login.codeResent",
-     "en": "A new verification code has been sent to {0}",
-     "km": "លេខកូដផ្ទៀងផ្ទាត់ថ្មីត្រូវបានបញ្ជូនទៅកាន់ {0} ហើយ។",
-     "note": "the code page, the message after sending it again",
-     "note_km": "ទំព័រលេខកូដ សារបន្ទាប់ពីផ្ញើម្តងទៀត"
-    },
-    {
-     "key": "i18n:login.invalidCode",
-     "en": "Invalid verification code. Please try again.",
-     "km": "លេខកូដមិនត្រឹមត្រូវ។ សូមព្យាយាមម្ដងទៀត។",
-     "note": "the log-in or code page, the message when it fails",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ ឬទំព័រលេខកូដ សារពេលវាបរាជ័យ"
-    },
-    {
-     "key": "i18n:login.sendFailed",
-     "en": "Failed to send verification code. Please try again.",
-     "km": "មិនអាចបញ្ជូនលេខកូដផ្ទៀងផ្ទាត់បានទេ។ សូមព្យាយាមម្ដងទៀត។",
-     "note": "the log-in or code page, the message when it fails",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ ឬទំព័រលេខកូដ សារពេលវាបរាជ័យ"
-    },
-    {
-     "key": "i18n:login.loginFailed",
-     "en": "Failed to log in. Please try again.",
-     "km": "ការចូលប្រើប្រាស់មិនជោគជ័យទេ។ សូមព្យាយាមម្ដងទៀត។",
-     "note": "the log-in or code page, the message when it fails",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ ឬទំព័រលេខកូដ សារពេលវាបរាជ័យ"
-    },
-    {
-     "key": "i18n:login.footer",
-     "en": "❤️ Proof of Humanity by HeartBank®",
-     "km": "❤️ ភស្តុតាងនៃភាពជាមនុស្ស ដោយ HeartBank®",
-     "note": "the log-in and code pages, the line at the foot",
-     "note_km": "ទំព័រចូលប្រើប្រាស់ និងទំព័រលេខកូដ បន្ទាត់នៅខាងក្រោម"
-    }
-   ]
-  },
-  {
-   "name": "Settings (/settings, after logging in)",
-   "name_km": "ការកំណត់ (/settings ក្រោយពេលចូលប្រើប្រាស់)",
-   "entries": [
-    {
-     "key": "i18n:settings.title",
-     "en": "Settings",
-     "km": "ការកំណត់ប្រព័ន្ធ",
-     "note": "the settings page, its title",
-     "note_km": "ទំព័រការកំណត់ ចំណងជើងរបស់វា"
-    },
-    {
-     "key": "i18n:settings.notifications",
-     "en": "Push Notifications",
-     "km": "ការជូនដំណឹង",
-     "note": "the settings page, the notifications row",
-     "note_km": "ទំព័រការកំណត់ ជួរការជូនដំណឹង"
-    },
-    {
-     "key": "i18n:settings.notificationsDesc",
-     "en": "Receive notifications when you get new thanks",
-     "km": "ទទួលការ ជូនដំណឹង ពេលអ្នកទទួលបាន ការអរគុណថ្មី",
-     "note": "the settings page, under the notifications row's name",
-     "note_km": "ទំព័រការកំណត់ ក្រោមឈ្មោះជួរការជូនដំណឹង"
-    },
-    {
-     "key": "i18n:settings.enable",
-     "en": "Enable",
-     "km": "បើក",
-     "note": "the settings page, the notifications button",
-     "note_km": "ទំព័រការកំណត់ ប៊ូតុងការជូនដំណឹង"
-    },
-    {
-     "key": "i18n:settings.disable",
-     "en": "Disable",
-     "km": "បិទ",
-     "note": "the settings page, the notifications button",
-     "note_km": "ទំព័រការកំណត់ ប៊ូតុងការជូនដំណឹង"
-    },
-    {
-     "key": "i18n:settings.enabled",
-     "en": "Notifications enabled",
-     "km": "បានបើកការជូនដំណឹង",
-     "note": "the settings page, the message after the button",
-     "note_km": "ទំព័រការកំណត់ សារបន្ទាប់ពីចុចប៊ូតុង"
-    },
-    {
-     "key": "i18n:settings.disabled",
-     "en": "Notifications disabled",
-     "km": "បានបិទការជូនដំណឹង",
-     "note": "the settings page, the message after the button",
-     "note_km": "ទំព័រការកំណត់ សារបន្ទាប់ពីចុចប៊ូតុង"
-    },
-    {
-     "key": "i18n:settings.unsupported",
-     "en": "Push notifications are not supported on this device",
-     "km": "ការជូនដំណឹងមិនអាចប្រើបានលើឧបករណ៍នេះទេ",
-     "note": "the settings page, in place of that line on a device without notifications",
-     "note_km": "ទំព័រការកំណត់ ជំនួសបន្ទាត់នោះ នៅលើឧបករណ៍ដែលគ្មានការជូនដំណឹង"
-    },
-    {
-     "key": "i18n:settings.denied",
-     "en": "Notification permission was denied. Please enable it in your browser settings.",
-     "km": "សិទ្ធិជូនដំណឹងត្រូវបានបដិសេធ។ សូមបើកវានៅក្នុងការកំណត់កម្មវិធីរុករក។",
-     "note": "the settings page, the message after the button",
-     "note_km": "ទំព័រការកំណត់ សារបន្ទាប់ពីចុចប៊ូតុង"
-    },
-    {
-     "key": "i18n:settings.installPrompt",
-     "en": "To receive push notifications, install this app on your device. ",
-     "km": "ដើម្បីទទួលការជូនដំណឹង សូមដំឡើងកម្មវិធីលើឧបករណ៍របស់អ្នក។ ",
-     "note": "the settings page, the note after notifications are turned on",
-     "note_km": "ទំព័រការកំណត់ កំណត់ចំណាំបន្ទាប់ពីបើកការជូនដំណឹង"
-    },
-    {
-     "key": "i18n:settings.installLink",
-     "en": "Install Now",
-     "km": "ដំឡើងឥឡូវនេះ",
-     "note": "the settings page, the link in that note",
-     "note_km": "ទំព័រការកំណត់ តំណក្នុងកំណត់ចំណាំនោះ"
-    }
-   ]
-  },
-  {
-   "name": "Install (/install, inside the installed app)",
-   "name_km": "ដំឡើង (/install នៅក្នុងកម្មវិធីដែលបានដំឡើង)",
-   "entries": [
-    {
-     "key": "i18n:pwa.alreadyInstalled",
-     "en": "Already Installed!",
-     "km": "បានដំឡើងរួចហើយ!",
-     "note": "the install page, inside the installed app: its title",
-     "note_km": "ទំព័រដំឡើង នៅក្នុងកម្មវិធីដែលបានដំឡើង៖ ចំណងជើងរបស់វា"
-    },
-    {
-     "key": "i18n:pwa.alreadyInstalledDesc",
-     "en": "HeartBank® is already installed on your device 🎉",
-     "km": "HeartBank® ត្រូវបានដំឡើងលើឧបករណ៍របស់អ្នករួចហើយ។",
-     "note": "the install page, inside the installed app: the line under the title",
-     "note_km": "ទំព័រដំឡើង នៅក្នុងកម្មវិធីដែលបានដំឡើង៖ បន្ទាត់ក្រោមចំណងជើង"
-    }
-   ]
-  },
-  {
-   "name": "Tutorials (/tutorials)",
-   "name_km": "មេរៀនណែនាំ (/tutorials)",
-   "entries": [
-    {
-     "key": "i18n:tutorials.title",
-     "en": "Quick Tutorials",
-     "km": "មេរៀនណែនាំ",
-     "note": "the tutorials page, its title",
-     "note_km": "ទំព័រមេរៀនណែនាំ ចំណងជើងរបស់វា"
-    },
-    {
-     "key": "i18n:tutorials.description",
-     "en": "Learn how to use HeartBank® step by step",
-     "km": "រៀនពីរបៀបប្រើ HeartBank® មួយជំហានម្ដងៗ",
-     "note": "the tutorials page, the line under its title",
-     "note_km": "ទំព័រមេរៀនណែនាំ បន្ទាត់ក្រោមចំណងជើង"
-    },
-    {
-     "key": "i18n:tutorial.step",
-     "en": "Step",
-     "km": "ជំហានទី",
-     "note": "an open tutorial, above its words (“Step 1/7”)",
-     "note_km": "មេរៀនដែលបានបើក ខាងលើពាក្យរបស់វា («ជំហានទី 1/7»)"
-    },
-    {
-     "key": "i18n:tutorial.steps",
-     "en": "steps",
-     "km": "ជំហាន",
-     "note": "the tutorials page, beside each tutorial (“7 steps”)",
-     "note_km": "ទំព័រមេរៀនណែនាំ នៅក្បែរមេរៀននីមួយៗ («7 ជំហាន»)"
-    },
-    {
-     "key": "i18n:tutorial.next",
-     "en": "Next",
-     "km": "បន្ទាប់",
-     "note": "an open tutorial, a button",
-     "note_km": "មេរៀនដែលបានបើក ប៊ូតុង"
-    },
-    {
-     "key": "i18n:tutorial.prev",
-     "en": "Back",
-     "km": "ថយក្រោយ",
-     "note": "an open tutorial, a button",
-     "note_km": "មេរៀនដែលបានបើក ប៊ូតុង"
-    },
-    {
-     "key": "i18n:tutorial.done",
-     "en": "Done",
-     "km": "រួចរាល់",
-     "note": "an open tutorial, the button on its last step",
-     "note_km": "មេរៀនដែលបានបើក ប៊ូតុងនៅជំហានចុងក្រោយ"
-    },
-    {
-     "key": "i18n:tutorial.comingSoon",
-     "en": "Coming soon",
-     "km": "នឹងមកដល់ឆាប់ៗ",
-     "note": "the tutorials page, beside a tutorial not ready yet",
-     "note_km": "ទំព័រមេរៀនណែនាំ នៅក្បែរមេរៀនដែលមិនទាន់រួចរាល់"
-    },
-    {
-     "key": "i18n:tutorial.installApp.title",
-     "en": "How to Install App",
-     "km": "របៀបដំឡើងកម្មវិធី",
-     "note": "the tutorials page, a tutorial's name (and its title when open)",
-     "note_km": "ទំព័រមេរៀនណែនាំ ឈ្មោះមេរៀនមួយ (និងចំណងជើងរបស់វាពេលបើក)"
-    },
-    {
-     "key": "i18n:tutorial.installApp.step1",
-     "en": "Tap on the ⋯ (menu) icon",
-     "km": "ចុចលើរូបតំណាង ⋯ (ម៉ឺនុយ)",
-     "note": "the tutorial “How to Install App”, step 1",
-     "note_km": "មេរៀន «របៀបដំឡើងកម្មវិធី» ជំហានទី 1"
-    },
-    {
-     "key": "i18n:tutorial.installApp.step2",
-     "en": "Tap on \"Open in external browser\"",
-     "km": "ចុចលើ (Open in external browser)",
-     "note": "the tutorial “How to Install App”, step 2",
-     "note_km": "មេរៀន «របៀបដំឡើងកម្មវិធី» ជំហានទី 2"
-    },
-    {
-     "key": "i18n:tutorial.installApp.step3",
-     "en": "Tap on the ⋯ (menu) icon",
-     "km": "ចុចលើរូបតំណាង ⋯ (ម៉ឺនុយ)",
-     "note": "the tutorial “How to Install App”, step 3",
-     "note_km": "មេរៀន «របៀបដំឡើងកម្មវិធី» ជំហានទី 3"
-    },
-    {
-     "key": "i18n:tutorial.installApp.step4",
-     "en": "Tap on \"Share\" button",
-     "km": "ចុចលើប៊ូតុង (Share)",
-     "note": "the tutorial “How to Install App”, step 4",
-     "note_km": "មេរៀន «របៀបដំឡើងកម្មវិធី» ជំហានទី 4"
-    },
-    {
-     "key": "i18n:tutorial.installApp.step5",
-     "en": "Tap on \"Add to Home Screen\"",
-     "km": "ចុចលើ (Add to Home Screen)",
-     "note": "the tutorial “How to Install App”, step 5",
-     "note_km": "មេរៀន «របៀបដំឡើងកម្មវិធី» ជំហានទី 5"
-    },
-    {
-     "key": "i18n:tutorial.installApp.step6",
-     "en": "Tap on \"Add\" button",
-     "km": "ចុចលើប៊ូតុង (Add)",
-     "note": "the tutorial “How to Install App”, step 6",
-     "note_km": "មេរៀន «របៀបដំឡើងកម្មវិធី» ជំហានទី 6"
-    },
-    {
-     "key": "i18n:tutorial.installApp.step7",
-     "en": "You should now see the HeartBank® app icon on your Home Screen 🎉",
-     "km": "ឥឡូវនេះ អ្នកនឹងឃើញរូបតំណាងកម្មវិធី **HeartBank®** នៅលើអេក្រង់ដើម (Home Screen) របស់អ្នកហើយ! 🎉",
-     "note": "the tutorial “How to Install App”, step 7",
-     "note_km": "មេរៀន «របៀបដំឡើងកម្មវិធី» ជំហានទី 7"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.title",
-     "en": "How to Log In via Phone",
-     "km": "របៀបចូលប្រើតាមទូរស័ព្ទ",
-     "note": "the tutorials page, a tutorial's name (and its title when open)",
-     "note_km": "ទំព័រមេរៀនណែនាំ ឈ្មោះមេរៀនមួយ (និងចំណងជើងរបស់វាពេលបើក)"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step1",
-     "en": "Tap on the ☰ (menu) icon",
-     "km": "សូមចុចលើរូបតំណាង ☰ (ម៉ឺនុយ)",
-     "note": "the tutorial “How to Log In via Phone”, step 1",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 1"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step2",
-     "en": "Tap on \"Phone Login\"",
-     "km": "សូមចុចលើពាក្យ \"ចូលប្រើតាមទូរស័ព្ទ\"",
-     "note": "the tutorial “How to Log In via Phone”, step 2",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 2"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step3",
-     "en": "Select your country code (+1) and enter your phone number",
-     "km": "ជ្រើសរើសលេខកូដប្រទេស (+855) ហើយបញ្ចូលលេខទូរស័ព្ទរបស់អ្នក",
-     "note": "the tutorial “How to Log In via Phone”, step 3",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 3"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step4",
-     "en": "Tap on \"Send Verification Code\"",
-     "km": "សូមចុចលើពាក្យ \"បញ្ជូនលេខកូដ\"",
-     "note": "the tutorial “How to Log In via Phone”, step 4",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 4"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step5",
-     "en": "You should see a message asking you to check your text messages",
-     "km": "អ្នកនឹងឃើញសារមួយដែលប្រាប់អ្នកឱ្យទៅពិនិត្យមើលសារ (SMS) ក្នុងទូរស័ព្ទ",
-     "note": "the tutorial “How to Log In via Phone”, step 5",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 5"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step6",
-     "en": "Open your messages and find the 6-digit verification code",
-     "km": "សូមបើកសាររបស់អ្នក ហើយស្វែងរកលេខកូដបញ្ជាក់ ៦ ខ្ទង់",
-     "note": "the tutorial “How to Log In via Phone”, step 6",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 6"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step7",
-     "en": "Enter the 6-digit code in this app",
-     "km": "សូមបញ្ចូលលេខកូដ ៦ ខ្ទង់ ទៅក្នុងកម្មវិធីនេះ",
-     "note": "the tutorial “How to Log In via Phone”, step 7",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 7"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step8",
-     "en": "Tap \"Verify\" to log in",
-     "km": "សូមចុចលើពាក្យ \"ផ្ទៀងផ្ទាត់\" ដើម្បីចូលប្រើប្រាស់",
-     "note": "the tutorial “How to Log In via Phone”, step 8",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 8"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step9",
-     "en": "You should see this success message",
-     "km": "អ្នកនឹងឃើញសារបញ្ជាក់ពីជោគជ័យ",
-     "note": "the tutorial “How to Log In via Phone”, step 9",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 9"
-    },
-    {
-     "key": "i18n:tutorial.phoneLogin.step10",
-     "en": "After a few seconds, your beating heart will appear which means you've successfully logged in! 🎉",
-     "km": "បន្ទាប់ពីពីរបីវិនាទីក្រោយមក រូបបេះដូងលោតរបស់អ្នកនឹងបង្ហាញឡើង ដែលមានន័យថាអ្នកបានចូលប្រើប្រាស់ដោយជោគជ័យហើយ! 🎉",
-     "note": "the tutorial “How to Log In via Phone”, step 10",
-     "note_km": "មេរៀន «របៀបចូលប្រើតាមទូរស័ព្ទ» ជំហានទី 10"
-    },
-    {
-     "key": "i18n:tutorial.notifications.title",
-     "en": "How to Enable Push Notifications",
-     "km": "របៀបបើកការជូនដំណឹង",
-     "note": "the tutorials page, a tutorial's name (and its title when open)",
-     "note_km": "ទំព័រមេរៀនណែនាំ ឈ្មោះមេរៀនមួយ (និងចំណងជើងរបស់វាពេលបើក)"
-    },
-    {
-     "key": "i18n:tutorial.notifications.step1",
-     "en": "Login and tap on the ☰ (menu) icon",
-     "km": "សូមចូលប្រើប្រាស់ រួចចុចលើរូបតំណាង ☰ (ម៉ឺនុយ)",
-     "note": "the tutorial “How to Enable Push Notifications”, step 1",
-     "note_km": "មេរៀន «របៀបបើកការជូនដំណឹង» ជំហានទី 1"
-    },
-    {
-     "key": "i18n:tutorial.notifications.step2",
-     "en": "Tap on \"Settings\"",
-     "km": "សូមចុចលើពាក្យ \"ការកំណត់ប្រព័ន្ធ\"",
-     "note": "the tutorial “How to Enable Push Notifications”, step 2",
-     "note_km": "មេរៀន «របៀបបើកការជូនដំណឹង» ជំហានទី 2"
-    },
-    {
-     "key": "i18n:tutorial.notifications.step3",
-     "en": "Tap on \"Enable\"",
-     "km": "ចុច \"បើក\"",
-     "note": "the tutorial “How to Enable Push Notifications”, step 3",
-     "note_km": "មេរៀន «របៀបបើកការជូនដំណឹង» ជំហានទី 3"
-    },
-    {
-     "key": "i18n:tutorial.notifications.step4",
-     "en": "Allow notifications when your browser asks",
-     "km": "សូមចុច (Allow) នៅកម្មវិធីរុករក (Browser) របស់អ្នក ដើម្បីទទួលបានការជូនដំណឹង",
-     "note": "the tutorial “How to Enable Push Notifications”, step 4",
-     "note_km": "មេរៀន «របៀបបើកការជូនដំណឹង» ជំហានទី 4"
-    },
-    {
-     "key": "i18n:tutorial.notifications.step5",
-     "en": "When you see this message, you have successfully registered for Push Notifications 🎉",
-     "km": "នៅពេលអ្នកឃើញសារនេះ មានន័យថាអ្នកបានចុះឈ្មោះសម្រាប់ ការជូនដំណឹង (Push Notifications) បានជោគជ័យហើយ! 🎉",
-     "note": "the tutorial “How to Enable Push Notifications”, step 5",
-     "note_km": "មេរៀន «របៀបបើកការជូនដំណឹង» ជំហានទី 5"
-    }
-   ]
-  },
-  {
-   "name": "The new-version message",
-   "name_km": "សារកំណែថ្មី",
-   "entries": [
-    {
-     "key": "i18n:update.available",
-     "en": "A new version is available.",
-     "km": "មានកំណែថ្មីហើយ។",
-     "note": "the message that a new version is ready, at the bottom of the screen",
-     "note_km": "សារថាមានកំណែថ្មី នៅខាងក្រោមអេក្រង់"
-    },
-    {
-     "key": "i18n:update.refresh",
-     "en": "Refresh",
-     "km": "ផ្ទុកឡើងវិញ",
-     "note": "that message, a button",
-     "note_km": "សារនោះ ប៊ូតុង"
-    },
-    {
-     "key": "i18n:update.dismiss",
-     "en": "Dismiss",
-     "km": "បិទ",
-     "note": "that message, a button",
-     "note_km": "សារនោះ ប៊ូតុង"
+     "note": "a document's page, around its text",
+     "note_km": "ទំព័រឯកសារ ជុំវិញអត្ថបទរបស់វា"
     }
    ]
   },
@@ -2311,123 +1784,6 @@
      "km": "កំពុងស្ថិតក្នុងការអភិវឌ្ឍន៍",
      "note": "the page for an address with no page, the line under it",
      "note_km": "ទំព័រសម្រាប់អាសយដ្ឋានដែលគ្មានទំព័រ បន្ទាត់ក្រោមវា"
-    }
-   ]
-  },
-  {
-   "name": "The old research address (/research)",
-   "name_km": "អាសយដ្ឋានស្រាវជ្រាវចាស់ (/research)",
-   "entries": [
-    {
-     "key": "pick:pages.research-redirect.ts:1af7977412",
-     "en": "Redirecting…",
-     "km": "កំពុងបញ្ជូនបន្ត…",
-     "note": "the old research address, for a moment before it moves on",
-     "note_km": "អាសយដ្ឋានស្រាវជ្រាវចាស់ មួយភ្លែតមុនពេលវាបញ្ជូនបន្ត"
-    },
-    {
-     "key": "pick:pages.research-redirect.ts:d4606e7ced",
-     "en": "The research corpus has moved to the founder-voice canonical at thonly.org.",
-     "km": "បណ្តុំឯកសារស្រាវជ្រាវបានផ្លាស់ទៅកាន់ទីតាំងផ្លូវការ ក្នុងសំឡេងរបស់ស្ថាបនិក នៅ thonly.org។",
-     "note": "the old research address, for a moment before it moves on",
-     "note_km": "អាសយដ្ឋានស្រាវជ្រាវចាស់ មួយភ្លែតមុនពេលវាបញ្ជូនបន្ត"
-    },
-    {
-     "key": "pick:pages.research-redirect.ts:02bdf3bd08",
-     "en": "Continue to",
-     "km": "បន្តទៅ",
-     "note": "the old research address, for a moment before it moves on",
-     "note_km": "អាសយដ្ឋានស្រាវជ្រាវចាស់ មួយភ្លែតមុនពេលវាបញ្ជូនបន្ត"
-    }
-   ]
-  },
-  {
-   "name": "Not on any page today (kept in the site's word table)",
-   "name_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ (រក្សាទុកក្នុងតារាងពាក្យរបស់គេហទំព័រ)",
-   "entries": [
-    {
-     "key": "i18n:menu.createAccount",
-     "en": "Create Account",
-     "km": "បង្កើតគណនី",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.title",
-     "en": "Install App",
-     "km": "ដំឡើងកម្មវិធី",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.description",
-     "en": "Install HeartBank® on your device to receive push notifications for the best experience",
-     "km": "សូមដំឡើងកម្មវិធី HeartBank® លើឧបករណ៍របស់អ្នក ដើម្បីទទួលបានការជូនដំណឹង (Push Notifications) សម្រាប់បទពិសោធន៍ប្រើប្រាស់ដ៏ល្អបំផុត។",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.installButton",
-     "en": "Install Now",
-     "km": "ដំឡើងឥឡូវនេះ",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.iosTitle",
-     "en": "Install on iPhone/iPad",
-     "km": "ដំឡើងលើ iPhone/iPad",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.iosStep1",
-     "en": "Tap the Share button (□↑) in Safari",
-     "km": "ចុចប៊ូតុង Share (□↑) នៅក្នុង Safari",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.iosStep2",
-     "en": "Scroll down and tap \"Add to Home Screen\"",
-     "km": "រមូរចុះក្រោម ហើយចុច \"Add to Home Screen\"",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.iosStep3",
-     "en": "Tap \"Add\" to confirm",
-     "km": "ចុច \"Add\" ដើម្បីបញ្ជាក់",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.manualTitle",
-     "en": "Install on your device",
-     "km": "ដំឡើងលើឧបករណ៍របស់អ្នក",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.manualStep1",
-     "en": "Open browser menu (⋮ or ⋯)",
-     "km": "បើកម៉ឺនុយកម្មវិធីរុករក (⋮ ឬ ⋯)",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.manualStep2",
-     "en": "Select \"Install app\" or \"Add to Home Screen\"",
-     "km": "ជ្រើសរើស \"Install app\" ឬ \"Add to Home Screen\"",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
-    },
-    {
-     "key": "i18n:pwa.manualStep3",
-     "en": "Confirm the installation",
-     "km": "បញ្ជាក់ការដំឡើង",
-     "note": "not shown on any page today",
-     "note_km": "មិនទាន់បង្ហាញនៅលើទំព័រណាមួយនៅឡើយ"
     }
    ]
   }
