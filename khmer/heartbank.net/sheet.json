@@ -5,8 +5,8 @@
  "about": "HeartBank®'s institutional site: white papers, position papers, annual reports and press releases, with the Product Roadmap, the Tree of Humanity and the Machine Door. The documents stay in English; every other word on the site is in Khmer too.",
  "about_km": "គេហទំព័ររបស់ស្ថាប័ន HeartBank®៖ ឯកសារស ឯកសារជំហរ របាយការណ៍ប្រចាំឆ្នាំ និងសេចក្តីប្រកាសព័ត៌មាន ព្រមទាំងផែនការអភិវឌ្ឍន៍ផលិតផល ដើមឈើនៃមនុស្សជាតិ និងទ្វារម៉ាស៊ីន។ ឯកសារទាំងនោះនៅតែជាភាសាអង់គ្លេស ពាក្យផ្សេងទៀតទាំងអស់នៅលើគេហទំព័រនេះ មានជាភាសាខ្មែរដែរ។",
  "accent": "#8200db",
- "made": "2026-12-02",
- "commit": "012aa2a",
+ "made": "2026-12-25",
+ "commit": "aeeed39",
  "groups": [
   {
    "name": "The header",
@@ -225,6 +225,20 @@
      "km": "អ្នកមានចិត្តល្អឡើង ហើយអ្នកដឹងគុណចុះ ក្នុងចំនួនដូចគ្នា ដូច្នេះសមុទ្រមិនដែលខ្ពស់ឡើងទេ។ វាគ្រាន់តែផ្លាស់ទី។",
      "note": "the front page, the second door (earth.333.eco), its line",
      "note_km": "ទំព័រដើម ទ្វារទីពីរ (earth.333.eco) ឃ្លារបស់វា"
+    },
+    {
+     "key": "new:scene.pause",
+     "en": "Pause",
+     "km": "ផ្អាក",
+     "note": "on every drawn scene, the button while it moves",
+     "note_km": "លើគំនូរមានចលនា ប៊ូតុងពេលគំនូរកំពុងរើ"
+    },
+    {
+     "key": "new:scene.play",
+     "en": "Play",
+     "km": "លេង",
+     "note": "on every drawn scene, the button once it is paused",
+     "note_km": "លើគំនូរមានចលនា ប៊ូតុងពេលគំនូរផ្អាក"
     }
    ]
   },
