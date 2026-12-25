@@ -1,0 +1,124 @@
+{
+ "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/).",
+ "host": "demo.heartbank.net",
+ "name": "heartbank.net",
+ "body": "heartbank",
+ "accent": [
+  "#0f52ba",
+  "#7fa6e6"
+ ],
+ "canvases": [
+  {}
+ ],
+ "hero": {
+  "pins": [
+   "HomeEnPhone.html",
+   "GenreEnPhone.html",
+   "HomeKmPhone.html",
+   "DocumentEnPhone.html",
+   "RoadmapEnPhone.html"
+  ],
+  "lede": {
+   "en": "The front door, a list of papers, a paper and the roadmap, drawn before the new heartbank.net went live. These are drawings. They charge nobody.",
+   "km": "ទំព័រមុខ បញ្ជីឯកសារ ឯកសារមួយ និងផែនទីបង្ហាញផ្លូវ គូរមុនពេល heartbank.net ថ្មីចេញផ្សាយ។ ទាំងនេះជាគំនូរ។ វាមិនគិតប្រាក់ពីនរណាទេ។"
+  }
+ },
+ "og": {
+  "title": "heartbank.net: drawings",
+  "description": "The new heartbank.net, drawn in English and Khmer, light and dark. These are drawings. They charge nobody.",
+  "alt": "A woman draws a phone screen at a table. Drawings of heartbank.net pages hang from a line on the wall above her."
+ },
+ "address": "heartbank.net",
+ "groups": [
+  {
+   "id": "home",
+   "pages": [
+    "home"
+   ],
+   "name": {
+    "en": "The front page",
+    "km": "ទំព័រមុខ"
+   },
+   "say": {
+    "en": "The front door, on a phone and on a computer.",
+    "km": "ច្រកចូល នៅលើទូរសព្ទ និងកុំព្យូទ័រ។"
+   },
+   "links": [
+    {
+     "href": "khmer/heartbank.net/",
+     "name": {
+      "en": "The Khmer review of heartbank.net",
+      "km": "ការពិនិត្យភាសាខ្មែររបស់ heartbank.net"
+     },
+     "say": {
+      "en": "Where native readers check the live site's Khmer.",
+      "km": "កន្លែងដែលអ្នកអានជាជនជាតិខ្មែរ ពិនិត្យភាសាខ្មែររបស់គេហទំព័រពិត។"
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "pages": [
+    "writing"
+   ],
+   "name": {
+    "en": "The papers",
+    "km": "ឯកសារ"
+   },
+   "say": {
+    "en": "A list of papers, and one paper open.",
+    "km": "បញ្ជីឯកសារ និងឯកសារមួយដែលបើក។"
+   }
+  },
+  {
+   "id": "roadmap",
+   "pages": [
+    "roadmap"
+   ],
+   "name": {
+    "en": "The roadmap",
+    "km": "ផែនទីបង្ហាញផ្លូវ"
+   },
+   "say": {
+    "en": "What each product is, and where it stands.",
+    "km": "ផលិតផលនីមួយៗជាអ្វី និងដល់កម្រិតណា។"
+   }
+  },
+  {
+   "id": "states",
+   "pages": [
+    "states"
+   ],
+   "name": {
+    "en": "When something is missing",
+    "km": "ពេលមានអ្វីបាត់"
+   },
+   "say": {
+    "en": "A paper still planned, one that did not load, and an address with nothing at it.",
+    "km": "ឯកសារដែលនៅគ្រោង ឯកសារដែលមិនបានផ្ទុក និងអាសយដ្ឋានដែលគ្មានអ្វី។"
+   },
+   "links": [
+    {
+     "href": "https://demo.333.eco/#earth",
+     "name": {
+      "en": "The Earth drawings",
+      "km": "គំនូរផែនដី"
+     },
+     "say": {
+      "en": "They moved to demo.333.eco.",
+      "km": "គំនូរទាំងនោះបានផ្លាស់ទៅ demo.333.eco។"
+     }
+    }
+   ]
+  }
+ ],
+ "small": {
+  "en": "HeartBank® is a data bank of gratitude. It is not a chartered bank or financial institution; it does not provide banking services, hold deposits, or extend credit. These are drawings. They charge nobody, and nothing in them is live. They were drawn before the live page, and the live page is the one to trust. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.",
+  "km": "HeartBank® ជាឃ្លាំងទិន្នន័យនៃការដឹងគុណ។ វាមិនមែនជាធនាគារមានអាជ្ញាប័ណ្ណ ឬស្ថាប័នហិរញ្ញវត្ថុទេ ហើយមិនផ្តល់សេវាធនាគារ មិនទទួលរក្សាប្រាក់បញ្ញើ ឬផ្តល់ឥណទានឡើយ។ ទាំងនេះជាគំនូរ។ វាមិនគិតប្រាក់ពីនរណាទេ ហើយគ្មានអ្វីក្នុងគំនូរដំណើរការពិតឡើយ។ វាត្រូវបានគូរមុនទំព័រពិត ដូច្នេះសូមជឿលើទំព័រពិតដែលកំពុងដំណើរការ។ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ។ ទំព័រនេះមិនបង្ហាញក្នុងម៉ាស៊ីនស្វែងរកទេ តែអាចចែករំលែកតាមតំណបាន។ ទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។"
+ },
+ "media": {
+  "register": "M-0093",
+  "credit": "HeartBank®"
+ }
+}

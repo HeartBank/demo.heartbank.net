@@ -31,8 +31,7 @@ memory files disagree, memory is canonical.
 ## Rebuild
 
 ```sh
-node words.mjs && python3 build-boards.py && python3 build-index.py && python3 build-wall.py
-python3 build-og.py && python3 build-icons.py     # only when the card or the icons change
+node words.mjs && python3 build-boards.py
 ```
 
 Then commit and push; GitHub Pages publishes the `main` branch. Every board and stylesheet URL carries its own content hash, so a new
@@ -47,3 +46,7 @@ drawing is a new address and a phone never shows a stale one.
 - **The shared frame**: the estate's type scale (12 · 14 · 16 · 20 · 28 · 40), the page strip on a phone and the left panel on a desktop,
   the footer with the not-a-chartered-bank paragraph, the founder line and the theme switch.
 - **The account pages and the tutorials are gone** (F3), so there is no log-in anywhere on these boards.
+
+## The front page and the wall (2026-12-25)
+
+They come from the template every demo site shares: `kit/` is a copy of `brand.333.eco/demo/`, never edited here. This site's own words, colors and groups are in `demo.json`. After any change: `node kit/shots.mjs`, then `python3 kit/check.py`. The drawings themselves are not touched by it: they are dated records.

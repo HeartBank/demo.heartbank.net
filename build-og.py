@@ -72,6 +72,7 @@ def main():
     if not os.path.exists(CHROME):
         sys.exit("Chrome not found at %s — render the cards elsewhere." % CHROME)
     only = set(sys.argv[1:])
+    CARDS.pop("og.png", None)  # the front page's card: node kit/shots.mjs --og
     for name, body in CARDS.items():
         if only and name not in only:
             continue
