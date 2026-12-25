@@ -33,6 +33,6 @@ header { position: fixed; z-index: 5; inset: 10px 10px auto; display: grid; grid
   #tabs { flex-direction: column; align-self: stretch; overflow: hidden auto; margin: 8px -12px 0 -18px; padding: 4px 10px; -webkit-mask: none; mask: none; scrollbar-width: thin; min-height: 0; scroll-snap-type: none; }
   .tab { white-space: normal; text-align: left; padding: 9px 12px; border-radius: 16px; display: flex; justify-content: space-between; gap: 10px; line-height: 1.4; }
   .tab.sub { margin-left: 14px; }
-  .hint { left: 308px; }
+  .hint { left: 336px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

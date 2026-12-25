@@ -1,5 +1,5 @@
 {
- "version": "0.4.3",
+ "version": "0.4.4",
  "files": {
   "art.py": "833f60bcc65e2075dcab8f9599cd529b4b9c8ac903351c7dba03b7d3587c79b3",
   "build.py": "82e94176fd72710b302cebe9feb7bbec486368644af91914fd02886941228487",
@@ -10,7 +10,7 @@
   "shell.js": "47b8cf76989637c99d7c45f456c753310ead59c613b578ccfad8df3e3634165f",
   "shots.mjs": "d729f8d86cb32b011396cbb37a6ec4e7a197b371225d72ff9a33cb8eb3e94d06",
   "tokens.json": "33c993a15169a9b0e88aa7b8c928a1ad8cc9eabbb61df40f19750c0a6a52defb",
-  "wall.css": "e50bea8b8de0ed3ed7f3cc084a714f455d30765aba52b08be74afd641db9bd91",
+  "wall.css": "0ca0f8db83b9c2c0a50b5bf4100d7e60d31c77684a7162baef6685bcde3372be",
   "wall.js": "cc7f8b6c5d250439ac0c18f0566d827d5abe9fab9e1e78ce497f53edc30b8a3f",
   "words.json": "8503f0912c2406018a3e29ab8a063e32f8f0ac8aa6d50cf7376580bdb944cc6f"
  }
