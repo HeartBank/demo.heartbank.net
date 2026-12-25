@@ -23,6 +23,7 @@ header { display: flex; align-items: center; justify-content: space-between; hei
 .brand .word { display: block; --b: calc(.68em * 1.1 / .7534); }
 .brand .word svg { display: inline; width: var(--b); height: var(--b); color: var(--accent); vertical-align: baseline; margin: calc(var(--b) * -.09312) calc(var(--b) * -.09312 - 1px) calc(var(--b) * -.15333) calc(var(--b) * -.15343 + 1px); }
 .brand sup { font-size: .55em; font-weight: 500; vertical-align: .62em; line-height: 0; margin-left: .06em; }
+@media (max-width: 419px) { .brand { gap: 8px; } .brand .body-logo + span { font-size: 17px; } } @media (max-width: 359px) { .brand .body-logo + span { font-size: 14px; } .seg a, .seg button { padding: 0 8px; } }  /* a site's own name fits the smallest phone */
 .tools { display: flex; align-items: center; gap: 4px; }
 .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; padding: 3px; font-size: 14px; line-height: 1.5; }
 .seg a, .seg button { display: inline-flex; align-items: center; height: 32px; line-height: 1.2; padding: 0 12px; border: 0; border-radius: 999px; background: none; color: var(--ink-dim); text-decoration: none; }
