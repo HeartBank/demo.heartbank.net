@@ -1,4 +1,6 @@
-Copyright 2022 The Noto Project Authors (https://github.com/notofonts/khmer)
+Noto Sans Khmer: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/khmer)
+Newsreader: Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+newsreader-latin-600.woff2 is Newsreader, modified: cut to its 600 weight and to Latin letters, with a service mark sign (U+2120) added, drawn from its own S and M.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
