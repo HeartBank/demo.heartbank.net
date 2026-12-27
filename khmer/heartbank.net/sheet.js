@@ -8,6 +8,7 @@ import { flatten, matches, placeholderGap, stateOf, wordTable } from "./logic.js
 const meta = (n) => document.querySelector(`meta[name="${n}"]`)?.content ?? "";
 const API = meta("translate-api").replace(/\/$/, "");
 const SITE = meta("translate-site");
+// the way back to every task: the hearts and the link beside them, WITH the token (⛔ it stays after the #, which no server sees)
 const TOKEN = (location.hash.match(/[#&]k=([A-Za-z0-9_-]{20,200})/) ?? [])[1] ?? null;
 const DRAFT_KEY = (key, kind) => `khmer-review:${SITE}:${key}:${kind}`;
 const store = {
@@ -54,6 +55,7 @@ const marked = (s, lang) => {
 };
 const day = (ms) => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 
+for (const k of ["home", "back"]) { const a = document.getElementById(k); if (a) a.href = API + "/" + (TOKEN ? "#k=" + TOKEN : ""); }
 let shots = null, sheet, entries, rows = [], byKey = new Map(), role = null, myName = null, online = true, filter = "all", query = "", open = null, lastLoad = 0;
 
 async function loadRows() {
@@ -113,8 +115,10 @@ function header() {
   find.value = query;
   let timer;
   find.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { query = find.value; renderList(); }, 150); });
+  // how far the review has come: in words, then as cloth already woven, beside the drawing
+  const woven = el("i", { class: all && done === all ? "all" : "" }); woven.style.width = (all ? (100 * done) / all : 0) + "%";
+  document.getElementById("done").replaceChildren(el("p", { class: "progress" }, bi("progress", { a: String(done), b: String(all) })), el("span", { class: "cloth", "aria-hidden": "true" }, woven));
   bar.append(el("div", { class: "tools" },
-    el("p", { class: "progress" }, bi("progress", { a: String(done), b: String(all) })),
     el("div", { class: "filter", role: "group", "aria-label": T.show[1] },
       el("button", { type: "button", "aria-pressed": String(filter === "all"), onclick: () => { filter = "all"; render(); } }, bi([`${T.all[0]} (${all})`, `${T.all[1]} (${all})`])),
       el("button", { type: "button", "aria-pressed": String(filter === "todo"), onclick: () => { filter = "todo"; render(); } }, bi([`${T.todo[0]} (${todo})`, `${T.todo[1]} (${todo})`]))),
@@ -175,7 +179,7 @@ function picture(e) {
 function card(e) {
   const s = st(e);
   const unsent = ["text", "note"].filter((k) => store.get(DRAFT_KEY(e.key, k)));
-  const art = el("article", { class: `card ${s.status}${e.waiting ? " long" : ""}`, id: "e-" + e.key, "data-key": e.key });
+  const art = el("article", { class: `card ${s.status}${e.waiting ? " long" : ""}${shots?.entries?.[e.key] ? " seen" : ""}`, id: "e-" + e.key, "data-key": e.key });
   art.append(el("div", { class: "head" },
     el("span", { class: "n", text: String(e.n) }),
     el("span", { class: "badge" }, bi(s.status)),
@@ -331,24 +335,26 @@ async function refresh() {
 }
 
 async function main() {
+  // everything is asked for at once: the site's words, the tool's, the pictures' places, whose link this is, and what is already entered
+  const json = (f) => fetch(f, { cache: "no-cache" }).then((r) => r.json());
+  const mine = TOKEN ? fetch(`${API}/v1/me`, { headers: { authorization: "Bearer " + TOKEN }, cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null) : Promise.resolve(null);
+  const seen = fetch("shots/shots.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const entered = loadRows().catch(() => null);
   let words;
-  try {
-    [sheet, words] = await Promise.all(["sheet.json", "words.json"].map((f) => fetch(f, { cache: "no-cache" }).then((r) => r.json())));
-    shots = await fetch("shots/shots.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  } catch {
-    document.getElementById("list").textContent = "sheet.json could not be read.";
-    return;
-  }
+  try { [sheet, words] = await Promise.all(["sheet.json", "words.json"].map(json)); }
+  catch { for (const k of ["status", "list"]) document.getElementById(k).replaceChildren(); document.getElementById("failed").hidden = false; return; }
   T = wordTable(words);
-  if (/^#[0-9a-f]{6}$/i.test(sheet.accent ?? "")) document.documentElement.style.setProperty("--accent", sheet.accent);
+  langs();
+  if (/^#[0-9a-f]{6}$/i.test(sheet.accent ?? "")) document.documentElement.style.setProperty("--site", sheet.accent);
   entries = flatten(sheet);
-  if (TOKEN) {
-    const me = await fetch(`${API}/v1/me`, { headers: { authorization: "Bearer " + TOKEN }, cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    role = me?.role ?? null;
-    myName = me?.name ?? null;
-  }
-  try { rows = await loadRows(); } catch { online = false; }
+  const [me, s1] = await Promise.all([mine, seen]);
+  shots = s1; role = me?.role ?? null; myName = me?.name ?? null;
+  // ⛔ no entry is drawn before the store has answered: "Not yet reviewed" would be untrue for as long as it took
+  rows = role === "admin" ? await loadRows().catch(() => null) : await entered;   // the admin's own read names each reviewer
+  if (!rows) { rows = []; online = false; }
   reindex();
+  // someone who has reviewed here before knows how; a first visit opens the instructions
+  document.getElementById("how").open = !entries.some((e) => st(e).status !== "todo");
   render();
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") refresh(); });
   window.addEventListener("focus", refresh);

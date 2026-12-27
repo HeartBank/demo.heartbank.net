@@ -230,6 +230,16 @@
      "en": "Press Save again to keep it as written.",
      "km": "ចុច «រក្សាទុក» ម្តងទៀត ដើម្បីរក្សាទុកតាមដែលបានសរសេរ។",
      "status": "draft"
+    },
+    "opening": {
+     "en": "Opening…",
+     "km": "កំពុងបើក…",
+     "status": "draft"
+    },
+    "noLoad": {
+     "en": "This page could not load its words. Please open it again.",
+     "km": "ទំព័រនេះមិនអាចផ្ទុកពាក្យរបស់វាបានទេ។ សូមបើកវាម្តងទៀត។",
+     "status": "draft"
     }
    },
    "name_km": "ទំព័រពិនិត្យ · សារ"
@@ -293,14 +303,19 @@
   {
    "name": "Home page · task.333.eco",
    "entries": {
+    "homeTitle": {
+     "en": "Tasks",
+     "km": "កិច្ចការ",
+     "status": "draft"
+    },
     "homeLede": {
-     "en": "The sites whose Khmer you can review. Each opens with your own link.",
-     "km": "គេហទំព័រដែលអ្នកអាចពិនិត្យភាសាខ្មែរបាន។ នីមួយៗបើកជាមួយតំណផ្ទាល់ខ្លួនរបស់អ្នក។",
+     "en": "Small jobs that need a person. Each opens with your own link.",
+     "km": "កិច្ចការតូចៗដែលត្រូវការមនុស្ស។ នីមួយៗបើកជាមួយតំណផ្ទាល់ខ្លួនរបស់អ្នក។",
      "status": "draft"
     },
     "homeViewOnly": {
-     "en": "Open this page from your own link to review. Without it, the pages are view only.",
-     "km": "សូមបើកទំព័រនេះពីតំណផ្ទាល់ខ្លួនរបស់អ្នក ដើម្បីពិនិត្យ។ បើគ្មានតំណ ទំព័រទាំងនោះសម្រាប់មើលតែប៉ុណ្ណោះ។",
+     "en": "Open this page from your own link to see your tasks. Without it, the pages are view only.",
+     "km": "សូមបើកទំព័រនេះពីតំណផ្ទាល់ខ្លួនរបស់អ្នក ដើម្បីឃើញកិច្ចការរបស់អ្នក។ បើគ្មានតំណ ទំព័រទាំងនោះសម្រាប់មើលតែប៉ុណ្ណោះ។",
      "status": "draft"
     },
     "homeNone": {
@@ -309,18 +324,18 @@
      "status": "draft"
     },
     "homeAbout": {
-     "en": "This keeps the Khmer that native readers approve for our sites.",
-     "km": "កន្លែងនេះរក្សាទុកភាសាខ្មែរដែលអ្នកអានជនជាតិខ្មែរបានអនុម័ត សម្រាប់គេហទំព័ររបស់យើង។",
+     "en": "This keeps what you do for us: your words, recordings and pictures, and the Khmer that native readers approve for our sites.",
+     "km": "កន្លែងនេះរក្សាទុកអ្វីដែលអ្នកធ្វើសម្រាប់យើង៖ ពាក្យ ការថតសំឡេង និងរូបភាពរបស់អ្នក ព្រមទាំងភាសាខ្មែរដែលអ្នកអានជនជាតិខ្មែរបានអនុម័តសម្រាប់គេហទំព័ររបស់យើង។",
      "status": "draft"
     },
     "homeYours": {
-     "en": "Your sites",
-     "km": "គេហទំព័ររបស់អ្នក",
+     "en": "Khmer to review: your sites",
+     "km": "ភាសាខ្មែរសម្រាប់ពិនិត្យ៖ គេហទំព័ររបស់អ្នក",
      "status": "draft"
     },
     "homeOthers": {
-     "en": "Other sites (you may review these too)",
-     "km": "គេហទំព័រផ្សេងទៀត (អ្នកក៏អាចពិនិត្យបានដែរ)",
+     "en": "Khmer to review: other sites (you may review these too)",
+     "km": "ភាសាខ្មែរសម្រាប់ពិនិត្យ៖ គេហទំព័រផ្សេងទៀត (អ្នកក៏អាចពិនិត្យបានដែរ)",
      "status": "draft"
     },
     "homeLinks": {
@@ -361,6 +376,16 @@
     "linkShare": {
      "en": "Share",
      "km": "ចែករំលែក",
+     "status": "draft"
+    },
+    "homeSites": {
+     "en": "Khmer to review",
+     "km": "ភាសាខ្មែរសម្រាប់ពិនិត្យ",
+     "status": "draft"
+    },
+    "homeDrawn": {
+     "en": "The drawings here are made with AI.",
+     "km": "គំនូរនៅទីនេះធ្វើឡើងដោយប្រើ AI។",
      "status": "draft"
     }
    },
@@ -832,6 +857,16 @@
     "listenDownload": {
      "en": "Download ({size})",
      "km": "ទាញយក ({size})",
+     "status": "draft"
+    },
+    "taskHow": {
+     "en": "How to do this",
+     "km": "របៀបធ្វើ",
+     "status": "draft"
+    },
+    "taskAllDone": {
+     "en": "All done. Thank you!",
+     "km": "រួចរាល់ទាំងអស់ហើយ។ សូមអរគុណ!",
      "status": "draft"
     }
    },
