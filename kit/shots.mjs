@@ -18,7 +18,7 @@ const SITE = JSON.parse(fs.readFileSync(path.join(ROOT, "demo.json"), "utf8")), 
 const run = promisify(execFile), canStamp = SITE.media && fs.existsSync(STAMP); let unstamped = 0;
 async function stamp(f, source, note) {
   if (!canStamp) { unstamped++; return; }
-  await run("python3", [STAMP, path.join(ROOT, f), "--source", source, "--rights", "reserved", "--credit", SITE.media.credit, "--depicts", "no identifiable person", "--consent", "n/a", "--disclosure", `https://${SITE.host}/`, "--register", SITE.media.register, "--note", note]);
+  await run("python3", [STAMP, path.join(ROOT, f), "--source", source, "--rights", "reserved", "--credit", SITE.media.credit, "--depicts", "no identifiable person", "--consent", "n/a", "--disclosure", source === "composite" ? "in this file's own label" : `https://${SITE.host}/`, "--register", SITE.media.register, "--note", note]);
 }
 async function take(pg, m) {
   const full = Math.round(800 * m.w / 390), short = m.w >= 1000 && m.h < full * .8; // a computer-wide drawing is shot whole and shrunk; one too short to fill the picture gives its left part instead
@@ -39,7 +39,7 @@ try {
     const pg = await br.newPage(); await pg.emulateMediaFeatures([{ name: "prefers-color-scheme", value: "light" }]); await pg.setViewport({ width: 1200, height: 630 });
     await pg.setRequestInterception(true); pg.on("request", (r) => (/analytics\.js/.test(r.url()) ? r.abort() : r.continue()));
     await pg.goto(at + "index.html", { waitUntil: "networkidle0", timeout: 30000 }); await pg.evaluate(async () => { document.documentElement.setAttribute("data-og", ""); await document.fonts.ready; }); await new Promise((ok) => setTimeout(ok, 300));
-    await pg.screenshot({ path: path.join(ROOT, "og.png") }); await stamp("og.png", "drawn", "Drawn by this site's own code; no AI picture."); execFileSync("python3", [path.join(KIT, "build.py")], { stdio: "inherit" });
+    await pg.screenshot({ path: path.join(ROOT, "og.png") }); await stamp("og.png", "composite", "Drawn by code that AI wrote."); execFileSync("python3", [path.join(KIT, "build.py")], { stdio: "inherit" });
   }
   console.log(`covers: ${todo.length} taken, ${want.length} in all${unstamped ? ` · ⚠️ ${unstamped} NOT stamped (demo.json media, or ${STAMP})` : ""}`);
 } finally { await br.close(); srv.close(); }

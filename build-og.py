@@ -87,8 +87,8 @@ def main():
                            check=True, capture_output=True)
             # /media step 6: a generator stamps its own output and fails when the stamp fails (register M-0017)
             stamp = os.path.join(HERE, "..", "..", "..", ".claude", "skills", "media", "scripts", "stamp.py")
-            subprocess.run(["python3", stamp, out, "--source", "drawn", "--rights", "reserved", "--register", "M-0017",
-                            "--disclosure", "https://demo.heartbank.net/", "--note", "the demo's link-preview card, drawn by code from the brand layer"],
+            subprocess.run(["python3", stamp, out, "--source", "composite", "--rights", "reserved", "--register", "M-0017",
+                            "--disclosure", "in this file's own label", "--note", "the demo's link-preview card, drawn by code from the brand layer"],
                            check=True, capture_output=True)
             print("%-22s %6d bytes, stamped M-0017" % (name, os.path.getsize(out)))
 
