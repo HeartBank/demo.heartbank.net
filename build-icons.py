@@ -35,4 +35,4 @@ print("site.webmanifest written")
 _LIB = os.path.join(HERE, "..", "..", "..", ".claude", "lib", "logos")
 _ENV = {**os.environ, "HOST": "https://demo.heartbank.net/"}
 subprocess.run([sys.executable, os.path.join(_LIB, "app-icon.py"), "heartbank-blue", HERE], check=True, env=_ENV)
-subprocess.run([sys.executable, os.path.join(_LIB, "icons.py"), "heartbank-blue", HERE, "favicon.svg=svg", "favicon-96x96.png=96"], check=True, env=_ENV)
+subprocess.run([sys.executable, os.path.join(_LIB, "icons.py"), "heartbank-blue", HERE, "favicon.svg=svg", "favicon-96x96.png=96", "favicon.ico=ico"], check=True, env=_ENV)
